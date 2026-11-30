@@ -2,41 +2,6 @@
  "bijgewerkt": "2026-11-30",
  "events": [
   {
-   "t": "2026-11-09T19:00",
-   "end": "2026-11-09T22:00",
-   "type": "fractie",
-   "title": "Fractievergadering",
-   "desc": "Bevestigd in de fractieagenda.",
-   "noTime": true
-  },
-  {
-   "t": "2026-11-10T19:30",
-   "end": "2026-11-10T22:00",
-   "type": "overig",
-   "title": "Symposium OP KOErs",
-   "desc": "Staat in de besloten iBabs-agenda (niet in de openbare kalender). Bron: schermafbeelding iBabs Kenneth 10-11."
-  },
-  {
-   "t": "2026-11-11T15:00",
-   "type": "overig",
-   "title": "Werkbezoek Aeronamic",
-   "desc": "Kenneth, Manon en Marnick. Bron: fractieagenda 2-11."
-  },
-  {
-   "t": "2026-11-13T09:00",
-   "type": "overig",
-   "title": "Euregio Academy Nordhorn",
-   "desc": "Manon. Bron: fractieagenda 2-11.",
-   "noTime": true
-  },
-  {
-   "t": "2026-11-14T10:00",
-   "type": "overig",
-   "title": "Bijeenkomst AZC",
-   "desc": "Kenneth, Manon en Marnick. Bron: fractieagenda 2-11.",
-   "end": "2026-11-14T13:30"
-  },
-  {
    "t": "2026-11-16T19:00",
    "end": "2026-11-16T22:00",
    "type": "fractie",
@@ -280,13 +245,6 @@
    "when": "open"
   },
   {
-   "id": "politiek-cafe",
-   "who": "Fractie",
-   "what": "Politiek café (eerste editie ma 30-11, De Zwarte Parochie) aankondigen op Facebook en de officiële pagina",
-   "when": "ruim vóór 30-11",
-   "klaar": "17-11-2026"
-  },
-  {
    "id": "vragen-wethouders",
    "who": "Fractie",
    "what": "Vragen voorbereiden voor bezoek wethouders Van Rees en Wessels",
@@ -300,6 +258,13 @@
    "van": "Kenneth",
    "kern": "Afbeelding, ingestuurd via de app (eerste test van het uploaden).",
    "link": "https://drive.google.com/file/d/19DR34rArUMYv4qgld1HAXcxlXdseFYMT/view"
+  },
+  {
+   "titel": "Motie Harmonie in de Grotestraat (concept)",
+   "datum": "30-11-2026",
+   "van": "Manon",
+   "kern": "Concepttekst van de PVV-motie over de Grotestraat, nog niet ingediend.",
+   "link": "https://drive.google.com/file/d/1x2il_Me98RC8Ch3yV8lTIRKBRQG4Re2I/view"
   }
  ],
  "heracles": {
