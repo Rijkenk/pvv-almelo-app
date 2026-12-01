@@ -62,10 +62,10 @@
    "noTime": true
   },
   {
-   "t": "2026-12-04T20:00",
+   "t": "2026-12-06T14:30",
    "type": "overig",
    "title": "Heracles – FC Emmen",
-   "desc": "Thuiswedstrijd, Keuken Kampioen Divisie. Seizoenskaarten fractie. Aanvangstijd kan nog wijzigen.",
+   "desc": "Thuiswedstrijd, Keuken Kampioen Divisie. Seizoenskaarten fractie. Verplaatst van vrijdag 4-12 naar zondag 6-12 om 14.30 uur (bericht Kenneth 1-12).",
    "link": "https://maak-agenda.nl/team/Heracles_Almelo/home"
   },
   {
@@ -263,7 +263,7 @@
  ],
  "heracles": {
   "voorkeuren": {
-   "2026-12-04": {
+   "2026-12-06": {
     "Manon": "+",
     "Marnick": "=",
     "Kenneth": "+",
