@@ -15,4 +15,4 @@ Bron: [vergaderpagina raad 15 december](https://almelo.bestuurlijkeinformatie.nl
 
 ## Kalender
 
-De reserveavond van 12 januari 2027 staat nu als gewone [politieke avond](https://almelo.bestuurlijkeinformatie.nl/Agenda/Index/00d492cc-d6ce-4853-ab89-e4e1051c1e69) in de kalender. De hamerraad van vandaag staat nog steeds niet in iBabs.
+De reserveavond van 12 januari 2027 staat nu als gewone [politieke avond](https://almelo.bestuurlijkeinformatie.nl/Agenda/Index/00d492cc-d6ce-4853-ab89-e4e1051c1e69) in de kalender. Er is vandaag geen hamerraad (bevestigd door Kenneth).
