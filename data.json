@@ -1,36 +1,6 @@
 {
- "bijgewerkt": "2026-12-04",
+ "bijgewerkt": "2026-12-07",
  "events": [
-  {
-   "t": "2026-11-16T19:00",
-   "end": "2026-11-16T22:00",
-   "type": "fractie",
-   "title": "Fractievergadering",
-   "desc": "Dinsdag 17-11: politieke avond.",
-   "noTime": true
-  },
-  {
-   "t": "2026-11-17T18:00",
-   "end": "2026-11-17T19:00",
-   "type": "overig",
-   "title": "Presidium",
-   "desc": "Staat in de besloten iBabs-agenda (niet in de openbare kalender). Bron: schermafbeelding iBabs Kenneth 10-11."
-  },
-  {
-   "t": "2026-11-17T19:30",
-   "end": "2026-11-17T19:45",
-   "type": "raad",
-   "title": "Hamerraad",
-   "desc": "Besluitenlijst 3 en 5 november, afhandeling ingekomen stukken (o.a. KHN precario, SSBA sfeerverlichting, VNG-akkoord flexwonen statushouders). Hamerstukken: zienswijze Veiligheidsregio Twente (KCR2) en TAM-omgevingsplan Badweg 8 (drie woningen).",
-   "link": "https://almelo.bestuurlijkeinformatie.nl/Agenda/Index/514514fe-b8ff-4bcd-8e5e-4477ba2689d2"
-  },
-  {
-   "t": "2026-11-20T20:00",
-   "type": "overig",
-   "title": "Heracles – Jong PSV",
-   "desc": "Thuiswedstrijd, Keuken Kampioen Divisie. Seizoenskaarten fractie. Aanvangstijd kan nog wijzigen.",
-   "link": "https://maak-agenda.nl/team/Heracles_Almelo/home"
-  },
   {
    "t": "2026-11-23T19:00",
    "end": "2026-11-23T22:00",
@@ -162,8 +132,16 @@
    "t": "2027-01-11T19:00",
    "end": "2027-01-11T22:00",
    "type": "fractie",
-   "title": "Fractievergadering (onder voorbehoud)",
-   "desc": "Dinsdag 12-1: alleen reserve-avond politieke avond.",
+   "title": "Fractievergadering",
+   "desc": "Dinsdag 12-1: politieke avond.",
+   "noTime": true
+  },
+  {
+   "t": "2027-01-18T19:00",
+   "end": "2027-01-18T22:00",
+   "type": "fractie",
+   "title": "Fractievergadering",
+   "desc": "Dinsdag 19-1: politieke avond.",
    "noTime": true
   },
   {
@@ -172,6 +150,14 @@
    "title": "Heracles – Helmond Sport",
    "desc": "Thuiswedstrijd, Keuken Kampioen Divisie. Seizoenskaarten fractie. Aanvangstijd kan nog wijzigen.",
    "link": "https://maak-agenda.nl/team/Heracles_Almelo/home"
+  },
+  {
+   "t": "2027-01-25T19:00",
+   "end": "2027-01-25T22:00",
+   "type": "fractie",
+   "title": "Fractievergadering",
+   "desc": "Dinsdag 26-1: raad. Politiek café ook op ma 25-1.",
+   "noTime": true
   },
   {
    "t": "2027-02-05T20:00",
