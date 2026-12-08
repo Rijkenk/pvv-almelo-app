@@ -157,7 +157,6 @@
     kop.appendChild(el("div", "rb-titel", "Komende vergaderingen"));
     items.forEach(function (x) { body.appendChild(itemNode(x, site)); });
     body.appendChild(knopNode(items, site));
-    body.appendChild(el("div", "rb-stamp", "Automatisch bijgewerkt · bron: raadsinformatie gemeente Almelo"));
     k.appendChild(kop); k.appendChild(body); box.appendChild(k);
     return true;
   }
@@ -205,9 +204,7 @@
       grid.style.gridTemplateColumns = "1fr";
     }
     k.appendChild(grid);
-    var st = el("div", "rb-stamp", "Automatisch bijgewerkt" + (vers ? " op " + datumLang(site.bijgewerkt) : "") + " · bron: almelo.bestuurlijkeinformatie.nl");
-    st.style.cssText = "padding:0 30px 18px;margin:0";
-    k.appendChild(st);
+    var ruimte = el("div"); ruimte.style.height = "14px"; k.appendChild(ruimte);
     box.appendChild(k);
     return true;
   }
