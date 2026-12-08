@@ -34,8 +34,9 @@
     ".pvv-rb .rb-dat{flex:0 0 52px;height:56px;border-radius:8px;background:#f3f5f9;text-align:center;padding-top:6px;border:2px solid #102554;color:#102554}" +
     ".pvv-rb .rb-dat b{display:block;font-size:20px;line-height:1.05}" +
     ".pvv-rb .rb-dat small{display:block;font-size:11px;font-weight:700;text-transform:uppercase}" +
-    ".pvv-rb .rb-dat.raad{background:#102554;color:#fff}" +
-    ".pvv-rb .rb-dat.nu{background:#e30613;border-color:#e30613;color:#fff}" +
+    ".pvv-rb .rb-dat.raad,#tm-sidebar .pvv-rb .rb-dat.raad{background:#102554;color:#fff!important}" +
+    ".pvv-rb .rb-dat b,.pvv-rb .rb-dat small,#tm-sidebar .pvv-rb .rb-dat b,#tm-sidebar .pvv-rb .rb-dat small{color:inherit!important}" +
+    ".pvv-rb .rb-dat.nu,#tm-sidebar .pvv-rb .rb-dat.nu{background:#e30613;border-color:#e30613;color:#fff!important}" +
     ".pvv-rb .rb-it{font-weight:800;font-size:15px;color:#102554}" +
     ".pvv-rb .rb-lab{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:#ffcc00;color:#102554;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:2px}" +
     ".pvv-rb .rb-lab.rood{background:#e30613;color:#fff}" +
@@ -258,6 +259,21 @@
     });
   }
 
+  // De kaart heeft eigen opmaak: haal rand/achtergrond van de module-omhulling in de zijkolom weg
+  function kaalModule(box) {
+    var zij = document.getElementById("tm-sidebar");
+    if (!zij || !zij.contains(box)) return;
+    var e = box.parentElement;
+    while (e && e !== zij) {
+      if (!/(^|\s)(uk-card[\w-]*|uk-panel|uk-tile[\w-]*|moduletable[\w-]*|custom[\w-]*|[\w-]*pvv-kaart[\w-]*)(\s|$)/.test(e.className || "")) { e = e.parentElement; continue; }
+      ["background", "box-shadow", "border", "padding"].forEach(function (p) {
+        e.style.setProperty(p, p === "background" ? "transparent" : p === "box-shadow" ? "none" : "0", "important");
+      });
+      e.style.setProperty("border-radius", "0", "important");
+      e = e.parentElement;
+    }
+  }
+
   function start() {
     autoNieuws();
     naarZijkolom();
@@ -281,7 +297,8 @@
         box.innerHTML = "";
         box.className = "pvv-raadblok pvv-rb " + variant;
         var ok = variant === "nieuws" ? renderNieuws(box, res[0], res[1]) : renderHome(box, res[0], res[1]);
-        if (!ok) box.style.display = "none";
+        if (!ok) { box.style.display = "none"; return; }
+        if (variant === "home") kaalModule(box);
       });
     });
   }
