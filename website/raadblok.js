@@ -231,8 +231,27 @@
     wrap.insertBefore(box, wrap.firstChild);
   }
 
+  // Homekaart hoort in de zijkolom: staat de module elders (bijv. positie top), verplaats hem
+  function naarZijkolom() {
+    var zij = document.getElementById("tm-sidebar");
+    if (!zij) return;
+    Array.prototype.forEach.call(document.querySelectorAll(".pvv-raadblok-home, .pvv-raadblok[data-variant=home]"), function (box) {
+      if (zij.contains(box)) return;
+      var oud = box.parentElement;
+      zij.insertBefore(box, zij.firstChild);
+      // lege module-omhulling die achterblijft verbergen
+      var leeg = null, e = oud;
+      while (e && e !== document.body && !e.matches(".tm-top, .tm-main, #tm-main, main, .uk-section, .uk-container, .tm-page") &&
+             e.textContent.trim() === "" && !e.querySelector("img, iframe, video")) {
+        leeg = e; e = e.parentElement;
+      }
+      if (leeg) leeg.style.display = "none";
+    });
+  }
+
   function start() {
     autoNieuws();
+    naarZijkolom();
     var boxes = document.querySelectorAll(".pvv-raadblok, .pvv-raadblok-home, .pvv-raadblok-nieuws");
     if (!boxes.length || !window.fetch || !window.Promise) {
       Array.prototype.forEach.call(boxes, function (b) { b.style.display = "none"; });
