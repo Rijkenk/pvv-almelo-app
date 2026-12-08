@@ -24,9 +24,9 @@
     ".pvv-rb *{box-sizing:border-box}" +
     ".pvv-rb .rb-kaart{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 8px 28px rgba(16,37,84,.10);border-bottom:5px solid #e30613}" +
     ".pvv-rb .rb-kop{background:#102554;padding:20px 22px 18px;border-bottom:4px solid #ffcc00}" +
-    ".pvv-rb .rb-kicker{margin:0 0 6px!important;color:#ffcc00;font-weight:700;letter-spacing:.14em;font-size:11px;text-transform:uppercase}" +
-    ".pvv-rb .rb-kicker.rood{color:#e30613}" +
-    ".pvv-rb .rb-titel{margin:0!important;color:#fff;font-size:21px;font-weight:800;line-height:1.15}" +
+    ".pvv-rb .rb-kicker,#tm-sidebar .pvv-rb .rb-kicker{display:block!important;margin:0 0 6px!important;padding:0!important;color:#ffcc00!important;font-family:inherit!important;font-weight:700;letter-spacing:.14em;font-size:11px;text-transform:uppercase}" +
+    ".pvv-rb .rb-kicker.rood,#tm-sidebar .pvv-rb .rb-kicker.rood{color:#e30613!important}" +
+    ".pvv-rb .rb-titel,#tm-sidebar .pvv-rb .rb-titel{display:block!important;margin:0!important;padding:0!important;color:#fff!important;text-transform:none!important;letter-spacing:0!important;font-size:21px!important;font-weight:800;line-height:1.15}" +
     ".pvv-rb .rb-body{padding:14px 22px 20px}" +
     ".pvv-rb .rb-item{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid #e8ecf3;color:inherit!important;text-decoration:none!important}" +
     ".pvv-rb .rb-item:last-of-type{border-bottom:0}" +
@@ -152,8 +152,8 @@
     var items = komende(ibabs.events, 3);
     if (!items.length) return false;
     var k = el("div", "rb-kaart"), kop = el("div", "rb-kop"), body = el("div", "rb-body");
-    kop.appendChild(el("p", "rb-kicker", "Gemeenteraad Almelo"));
-    kop.appendChild(el("p", "rb-titel", "Komende vergaderingen"));
+    kop.appendChild(el("div", "rb-kicker", "Gemeenteraad Almelo"));
+    kop.appendChild(el("div", "rb-titel", "Komende vergaderingen"));
     items.forEach(function (x) { body.appendChild(itemNode(x, site)); });
     body.appendChild(knopNode(items, site));
     body.appendChild(el("div", "rb-stamp", "Automatisch bijgewerkt · bron: raadsinformatie gemeente Almelo"));
@@ -168,8 +168,8 @@
     if (!vers) u = [];
     if (!items.length && !u.length) return false;
     var k = el("div", "rb-kaart"), kop = el("div", "rb-kop");
-    kop.appendChild(el("p", "rb-kicker", "Deze week in de raad"));
-    kop.appendChild(el("p", "rb-titel", "Wat speelt er in Almelo?"));
+    kop.appendChild(el("div", "rb-kicker", "Deze week in de raad"));
+    kop.appendChild(el("div", "rb-titel", "Wat speelt er in Almelo?"));
     k.appendChild(kop);
     var grid = el("div", "rb-grid");
     if (items.length) {
@@ -274,8 +274,10 @@
       haal(IBABS).catch(function () { return { events: [] }; }),
       haal(SITE).catch(function () { return {}; })
     ]).then(function (res) {
+      var heeftNieuws = Array.prototype.some.call(boxes, function (b) { return variantVan(b) === "nieuws"; });
       Array.prototype.forEach.call(boxes, function (box) {
         var variant = variantVan(box);
+        if (heeftNieuws && variant === "home") { box.style.display = "none"; return; }
         box.innerHTML = "";
         box.className = "pvv-raadblok pvv-rb " + variant;
         var ok = variant === "nieuws" ? renderNieuws(box, res[0], res[1]) : renderHome(box, res[0], res[1]);
