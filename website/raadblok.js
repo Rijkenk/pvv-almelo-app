@@ -1,8 +1,9 @@
 /* PVV Almelo - zelfbijwerkend raadsblok voor pvvoverijssel.nl/almelo
- * Plaats op de pagina een of meer van deze placeholders:
- *   <div class="pvv-raadblok" data-variant="home"></div>    (kaart zijkolom: 3 vergaderingen)
- *   <div class="pvv-raadblok" data-variant="nieuws"></div>  (breed blok: agenda + uitgelicht)
- * en laad dit script een keer (YOOtheme > Aangepaste code).
+ * Laad dit script een keer (YOOtheme > Aangepaste code > Script).
+ * Homepage: module "Aangepast" in de zijkolom met
+ *   <div class="pvv-raadblok-home">Komende vergaderingen worden geladen...</div>
+ * Nieuws-overzicht (pagina-klasse pvv-nieuws): het brede blok komt er vanzelf bovenaan.
+ * Elders kan ook <div class="pvv-raadblok-nieuws">...</div> geplaatst worden.
  * Bronnen (alleen openbare informatie):
  *   - ibabs.json  : openbare iBabs-kalender, elk uur bijgewerkt (branch nieuws-data)
  *   - website.json: uitgelichte onderwerpen + korte agendateksten, door de maandagtaak bijgewerkt
@@ -215,9 +216,28 @@
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
   }
 
+  function variantVan(box) {
+    if (box.getAttribute("data-variant") === "nieuws" || /pvv-raadblok-nieuws/.test(box.className)) return "nieuws";
+    return "home";
+  }
+
+  // Nieuws-overzicht (pagina-klasse pvv-nieuws, eerste pagina): blok automatisch bovenaan zetten
+  function autoNieuws() {
+    if (document.querySelector(".pvv-raadblok-nieuws, .pvv-raadblok[data-variant=nieuws]")) return;
+    var wrap = document.querySelector(".pvv-nieuws");
+    if (!wrap || !wrap.querySelector(".uk-article-title a")) return; // alleen overzicht, niet een los bericht
+    if (/[?&](limitstart|start)=[1-9]/.test(location.search)) return;
+    var box = el("div", "pvv-raadblok-nieuws");
+    wrap.insertBefore(box, wrap.firstChild);
+  }
+
   function start() {
-    var boxes = document.querySelectorAll(".pvv-raadblok");
-    if (!boxes.length || !window.fetch) return;
+    autoNieuws();
+    var boxes = document.querySelectorAll(".pvv-raadblok, .pvv-raadblok-home, .pvv-raadblok-nieuws");
+    if (!boxes.length || !window.fetch || !window.Promise) {
+      Array.prototype.forEach.call(boxes, function (b) { b.style.display = "none"; });
+      return;
+    }
     if (!document.getElementById("pvv-rb-css")) {
       var s = document.createElement("style"); s.id = "pvv-rb-css"; s.textContent = CSS;
       document.head.appendChild(s);
@@ -227,7 +247,7 @@
       haal(SITE).catch(function () { return {}; })
     ]).then(function (res) {
       Array.prototype.forEach.call(boxes, function (box) {
-        var variant = box.getAttribute("data-variant") === "nieuws" ? "nieuws" : "home";
+        var variant = variantVan(box);
         box.innerHTML = "";
         box.className = "pvv-raadblok pvv-rb " + variant;
         var ok = variant === "nieuws" ? renderNieuws(box, res[0], res[1]) : renderHome(box, res[0], res[1]);
