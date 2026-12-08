@@ -221,14 +221,23 @@
     return "home";
   }
 
-  // Nieuws-overzicht (pagina-klasse pvv-nieuws, eerste pagina): blok automatisch bovenaan zetten
+  // Nieuws-overzicht (/almelo/index.php/nieuws, eerste pagina): blok automatisch bovenaan de inhoud
   function autoNieuws() {
     if (document.querySelector(".pvv-raadblok-nieuws, .pvv-raadblok[data-variant=nieuws]")) return;
-    var wrap = document.querySelector(".pvv-nieuws");
-    if (!wrap || !wrap.querySelector(".uk-article-title a")) return; // alleen overzicht, niet een los bericht
-    if (/[?&](limitstart|start)=[1-9]/.test(location.search)) return;
+    if (!/\/nieuws\/?$/.test(location.pathname)) return;              // alleen de Nieuws-pagina zelf
+    if (/[?&](limitstart|start)=[1-9]/.test(location.search)) return;  // niet op pagina 2, 3, ...
+    var art = document.querySelector(".uk-article");
+    if (!art) return;
     var box = el("div", "pvv-raadblok-nieuws");
-    wrap.insertBefore(box, wrap.firstChild);
+    var msg = document.getElementById("system-message-container");
+    if (msg && msg.parentNode) { msg.parentNode.insertBefore(box, msg.nextSibling); return; }
+    // anders: vlak voor het blok met berichten, binnen de hoofdkolom
+    var main = document.getElementById("tm-main") || document.querySelector("main");
+    if (!main) return;
+    var e = art;
+    while (e.parentElement && e.parentElement !== main && !(main && e.parentElement.contains(document.getElementById("tm-sidebar")))) e = e.parentElement;
+    if (main && !main.contains(e)) return;
+    e.parentNode.insertBefore(box, e);
   }
 
   // Homekaart hoort in de zijkolom: staat de module elders (bijv. positie top), verplaats hem
