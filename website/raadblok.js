@@ -241,16 +241,30 @@
     e.parentNode.insertBefore(box, e);
   }
 
-  // Homekaart hoort in de zijkolom: staat de module elders (bijv. positie top), verplaats hem
+  // Homekaart hoort bovenaan de zijkolom, los van de module waarin hij geplakt is
+  function isGrid(n) {
+    return !!n && n.nodeType === 1 && (/(^|\s)uk-grid(\s|$)/.test(n.className || "") || n.hasAttribute("uk-grid"));
+  }
   function naarZijkolom() {
     var zij = document.getElementById("tm-sidebar");
     if (!zij) return;
     Array.prototype.forEach.call(document.querySelectorAll(".pvv-raadblok-home, .pvv-raadblok[data-variant=home]"), function (box) {
-      if (zij.contains(box)) return;
       var oud = box.parentElement;
-      zij.insertBefore(box, zij.firstChild);
-      // lege module-omhulling die achterblijft verbergen
-      var leeg = null, e = oud;
+      // module-omhulling: voorouder die direct in de zijkolom of direct in een grid in de zijkolom staat
+      var mod = null, e = box;
+      while (e && e !== zij && e !== document.body) {
+        var p = e.parentElement;
+        if (p === zij || (isGrid(p) && zij.contains(p))) { mod = e; break; }
+        e = p;
+      }
+      if (!zij.contains(box)) mod = null;
+      var houder = el("div", "pvv-rb-houder");
+      var lijst = mod ? mod.parentElement : zij;
+      lijst.insertBefore(houder, lijst.firstChild);
+      houder.appendChild(box);
+      if (mod) { mod.style.display = "none"; return; }
+      // stond buiten de zijkolom: lege omhulling verbergen
+      var leeg = null; e = oud;
       while (e && e !== document.body && !e.matches(".tm-top, .tm-main, #tm-main, main, .uk-section, .uk-container, .tm-page") &&
              e.textContent.trim() === "" && !e.querySelector("img, iframe, video")) {
         leeg = e; e = e.parentElement;
