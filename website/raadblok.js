@@ -12,6 +12,7 @@
 (function () {
   "use strict";
   var IBABS = "https://raw.githubusercontent.com/Rijkenk/pvv-almelo-app/nieuws-data/ibabs.json";
+  var PVVDATA = "https://raw.githubusercontent.com/Rijkenk/pvv-almelo-app/nieuws-data/pvv.json";
   var SITE = "https://raw.githubusercontent.com/Rijkenk/pvv-almelo-app/main/website.json";
   var KALENDER = "https://almelo.bestuurlijkeinformatie.nl/Calendar";
   var MOTIES = "/almelo/index.php/nieuws/moties-en-amendementen";
@@ -285,7 +286,110 @@
     }
   }
 
+
+  // ---------- Moties-pagina: nieuwe PVV-moties/amendementen uit iBabs automatisch toevoegen ----------
+  var MND = { jan: 0, feb: 1, mrt: 2, maa: 2, apr: 3, mei: 4, jun: 5, jul: 6, aug: 7, sep: 8, okt: 9, nov: 10, dec: 11 };
+  var KLEUR = { aangenomen: "#1f8a4c", verworpen: "#e30613", ingetrokken: "#8a8f9c", overig: "#102554" };
+
+  function kaartDatum(kaart) { // "Motie · 6 okt 2026"
+    var sp = kaart.querySelector("span");
+    var m = sp && /(\d{1,2})\s+([a-z]{3})[a-z]*\.?\s+(\d{4})/i.exec(sp.textContent);
+    return m && MND[m[2].toLowerCase()] != null ? new Date(+m[3], MND[m[2].toLowerCase()], +m[1]) : null;
+  }
+  function schoneTitel(t) {
+    t = String(t || "").replace(/\s+/g, " ").trim();
+    var i = t.indexOf(" - ");
+    if (i > 0 && i < 70 && /(PVV|VVD|CDA|LAS|D66|GL|PRO|CU|FvD|D\.?Nu|Motie|^M\d)/i.test(t.slice(0, i))) t = t.slice(i + 3);
+    t = t.replace(/^(motie( vreemd)?|amendement)\s*[:\-]?\s*/i, "").replace(/\s*\((aangenomen|verworpen)\)\s*$/i, "");
+    return t.charAt(0).toUpperCase() + t.slice(1);
+  }
+  function statusVan(s) {
+    s = String(s || "").toLowerCase();
+    return /aangenomen/.test(s) ? "aangenomen" : /verworpen/.test(s) ? "verworpen" : /ingetrokken/.test(s) ? "ingetrokken" : "overig";
+  }
+  function isPVV(x) { return /(^|[^a-z])(pvv|partij voor de vrijheid)([^a-z]|$)/i.test(x); }
+  function wie(it) {
+    var alle = (it.indieners || []).concat(it.medeindieners || []);
+    var anderen = alle.filter(function (x) { return !isPVV(x); });
+    if ((it.indieners || []).length && isPVV(it.indieners[0]))
+      return { tekst: "Ingediend door PVV" + (anderen.length ? " samen met " + anderen.join(", ") : ""), samen: anderen.length > 0 };
+    return { tekst: "Ingediend door " + ((it.indieners || [])[0] || "andere fractie") + ", PVV mede-indiener", samen: true };
+  }
+  function nieuweKaart(it, soort) {
+    var st = statusVan(it.status), k = KLEUR[st], d = parseT(it.datum + "T12:00"), w = wie(it);
+    var buiten = el("div", "pvv-mo pvv-mo-auto");
+    buiten.style.display = "flex";
+    buiten.setAttribute("data-soort", soort);
+    buiten.setAttribute("data-status", st);
+    var bin = el("div");
+    bin.style.cssText = "background:#fff;border-radius:10px;box-shadow:0 4px 18px rgba(16,37,84,.10);border-top:5px solid " + k + ";padding:20px 22px;flex:1;display:flex;flex-direction:column;";
+    var rij = el("div");
+    rij.style.cssText = "display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;";
+    var s1 = el("span", null, (soort === "motie" ? "Motie" : "Amendement") + " · " + d.getDate() + " " + MAANDEN[d.getMonth()] + " " + d.getFullYear());
+    s1.style.cssText = "color:#e30613;font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;";
+    var s2 = el("span", null, st === "overig" ? (it.status || "In behandeling") : st.charAt(0).toUpperCase() + st.slice(1));
+    s2.style.cssText = "background:" + k + ";color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px;white-space:nowrap;flex-shrink:0;";
+    rij.appendChild(s1); rij.appendChild(s2); bin.appendChild(rij);
+    var h = el("h3", null, schoneTitel(it.titel));
+    h.style.cssText = "text-transform:none;font-family:inherit;margin:0 0 8px;color:#102554;font-size:19px;font-weight:800;line-height:1.3;";
+    bin.appendChild(h);
+    var p = el("p", null, w.tekst);
+    p.style.cssText = "margin:0 0 16px;color:#5a6275;font-size:14px;";
+    bin.appendChild(p);
+    var href = veiligeLink(it.link);
+    if (href) {
+      var a = el("a", null, soort === "motie" ? "Lees de motie" : "Lees het amendement");
+      a.href = href; a.target = "_blank"; a.rel = "noopener";
+      a.style.cssText = "display:inline-block;margin-top:auto;align-self:flex-start;background:#102554;color:#fff;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.05em;padding:9px 18px;border-radius:6px;text-decoration:none;";
+      bin.appendChild(a);
+    }
+    buiten.appendChild(bin);
+    return { node: buiten, status: st, samen: w.samen };
+  }
+  function teller(label, erbij) {
+    if (!erbij) return;
+    Array.prototype.forEach.call(document.querySelectorAll("div"), function (d) {
+      if (d.children.length === 0 && d.textContent.trim().toLowerCase() === label && d.previousElementSibling) {
+        var n = d.previousElementSibling, v = parseInt(n.textContent, 10);
+        if (!isNaN(v)) n.textContent = String(v + erbij);
+      }
+    });
+  }
+  function motiesPagina() {
+    var mg = document.querySelector(".pvv-mg");
+    if (!mg || mg.getAttribute("data-auto") || !window.fetch) return;
+    mg.setAttribute("data-auto", "1");
+    var nieuwste = 0, titels = [];
+    Array.prototype.forEach.call(mg.querySelectorAll(".pvv-mo"), function (k) {
+      var d = kaartDatum(k); if (d && +d > nieuwste) nieuwste = +d;
+      var h = k.querySelector("h3"); if (h) titels.push(h.textContent.toLowerCase());
+    });
+    if (!nieuwste) return;
+    haal(PVVDATA).then(function (data) {
+      var nieuw = [];
+      [["moties", "motie"], ["amendementen", "amendement"]].forEach(function (p) {
+        (data[p[0]] || []).forEach(function (it) {
+          var d = parseT((it.datum || "") + "T12:00");
+          if (!d || +d <= nieuwste) return;
+          var t = schoneTitel(it.titel).toLowerCase();
+          if (titels.some(function (x) { return x.indexOf(t.slice(0, 25)) >= 0; })) return;
+          nieuw.push({ it: it, soort: p[1], d: d });
+        });
+      });
+      nieuw.sort(function (a, b) { return b.d - a.d; });
+      var tel = { motie: 0, amendement: 0, aangenomen: 0, samen: 0 };
+      for (var i = nieuw.length - 1; i >= 0; i--) {
+        var k = nieuweKaart(nieuw[i].it, nieuw[i].soort);
+        mg.insertBefore(k.node, mg.firstChild);
+        tel[nieuw[i].soort]++; if (k.status === "aangenomen") tel.aangenomen++; if (k.samen) tel.samen++;
+      }
+      teller("moties", tel.motie); teller("amendementen", tel.amendement);
+      teller("aangenomen", tel.aangenomen); teller("samen met andere fracties", tel.samen);
+    }).catch(function () {});
+  }
+
   function start() {
+    motiesPagina();
     autoNieuws();
     naarZijkolom();
     var boxes = document.querySelectorAll(".pvv-raadblok, .pvv-raadblok-home, .pvv-raadblok-nieuws");
