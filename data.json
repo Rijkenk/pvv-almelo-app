@@ -1,14 +1,6 @@
 {
- "bijgewerkt": "2026-12-08",
+ "bijgewerkt": "2026-12-09",
  "events": [
-  {
-   "t": "2026-11-23T19:00",
-   "end": "2026-11-23T22:00",
-   "type": "fractie",
-   "title": "Fractievergadering",
-   "desc": "Dinsdag 24-11: hoorzitting en fractievoorzittersoverleg.",
-   "noTime": true
-  },
   {
    "t": "2026-11-27T09:00",
    "type": "overig",
@@ -245,17 +237,24 @@
    "van": "Manon",
    "kern": "Concepttekst van de PVV-motie over de Grotestraat, nog niet ingediend.",
    "link": "https://drive.google.com/file/d/1x2il_Me98RC8Ch3yV8lTIRKBRQG4Re2I/view"
+  },
+  {
+   "titel": "Slotrapportage 2026 – raadsvoorstel",
+   "datum": "08-12-2026",
+   "van": "Kenneth",
+   "kern": "Raad 15-12: begrotingssaldo 2026 verbetert met 2,7 mln tot circa 7,0 mln voordelig; 2,1 mln budget wordt overgeheveld naar 2027.",
+   "link": "https://drive.google.com/file/d/11oG8i-AAflIc9FgDo2o51Es-GDbruMVk/view"
+  },
+  {
+   "titel": "Slotrapportage 2026 – bijlage 1 (definitief)",
+   "datum": "08-12-2026",
+   "van": "Kenneth",
+   "kern": "De volledige slotrapportage 2026 bij het raadsvoorstel voor de raad van 15-12.",
+   "link": "https://drive.google.com/file/d/1bqavgSF7-_baX8UVCoXJAtQFA2h5KaD1/view"
   }
  ],
  "heracles": {
   "voorkeuren": {
-   "2026-12-06": {
-    "Manon": "+",
-    "Marnick": "=",
-    "Kenneth": "+",
-    "Remco": "+",
-    "Mart": "+"
-   },
    "2026-12-11": {
     "Manon": "++",
     "Marnick": "+",
