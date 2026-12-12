@@ -1,0 +1,683 @@
+{
+ "bijgewerkt": "2026-12-12T11:02:12Z",
+ "status": {
+  "lokaal": {
+   "ok": true,
+   "sinds": "2026-12-12T11:02:12Z"
+  },
+  "kamer": {
+   "ok": true,
+   "sinds": "2026-12-12T11:02:12Z"
+  },
+  "landelijk": {
+   "ok": true,
+   "sinds": "2026-12-12T11:02:12Z"
+  },
+  "eerstekamer": {
+   "ok": false,
+   "fout": "geen feed gevonden",
+   "sinds": ""
+  }
+ },
+ "lokaal": [
+  {
+   "titel": "Kunstwerk van 2,5 meter breed duikt op bij kringloop en levert duizenden euro's op",
+   "link": "https://www.oost.nl/cultuur/3727812/kunstwerk-van-2-5-meter-breed-duikt-op-bij-kringloop-en-levert-duizenden-euros-op",
+   "datum": "2026-12-12T06:58:52Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Heleen heeft geen maag meer, onderzoekers willen dat in de toekomst voorkomen",
+   "link": "https://www.oost.nl/nieuws/3719228/heleen-heeft-geen-maag-meer-onderzoekers-willen-dat-in-de-toekomst-voorkomen",
+   "datum": "2026-12-12T06:00:00Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Hengelose begroting krijgt groen licht van provincie Overijssel",
+   "link": "https://www.1twente.nl/artikel/6472489/hengelose-begroting-krijgt-groen-licht-van-provincie-overijssel",
+   "datum": "2026-12-11T20:47:00Z",
+   "bron": "1Twente",
+   "almelo": false
+  },
+  {
+   "titel": "Lintje voor Jaap Besteman na ruim vijftig jaar inzet voor kunst en cultuur",
+   "link": "https://almelo1.nl/lintje-voor-jaap-besteman-na-ruim-vijftig-jaar-inzet-voor-kunst-en-cultuur/",
+   "datum": "2026-12-11T16:09:24Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Tijdelijke bruggen helpen fietsers en voetgangers bij afsluiting N346",
+   "link": "https://www.oost.nl/nieuws/3729559/tijdelijke-bruggen-helpen-fietsers-en-voetgangers-bij-afsluiting-n346",
+   "datum": "2026-12-11T16:01:59Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Voorstelling over mantelzorg in Almelo's theater: 'Ook podium voor maatschappelijke thema's'",
+   "link": "https://www.1twente.nl/artikel/6471460/voorstelling-over-mantelzorg-in-almelos-theater-ook-podium-voor-maatschappelijke-themas",
+   "datum": "2026-12-11T14:36:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Oud-materiaalman Arnold Meijer van Heracles Almelo overleden",
+   "link": "https://www.1twente.nl/artikel/6471421/oud-materiaalman-arnold-meijer-van-heracles-almelo-overleden",
+   "datum": "2026-12-11T14:09:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Van eerste rondjes tot pirouettes: ijspret op het Almelose Marktplein",
+   "link": "https://almelo1.nl/op-de-schaatsbaan-op-het-marktplein-een-sfeervolle-reportage-van-almelo1/",
+   "datum": "2026-12-11T13:43:32Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Matthijs uit Almelo is redder in nood voor mensen die digitaal vastlopen",
+   "link": "https://www.1twente.nl/artikel/6471136/matthijs-uit-almelo-is-redder-in-nood-voor-mensen-die-digitaal-vastlopen",
+   "datum": "2026-12-11T12:06:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Diva’s op Stal zetten kerst op z’n kop in Theater Hof 88",
+   "link": "https://almelo1.nl/divas-op-stal-zetten-kerst-op-zn-kop-in-theater-hof-88/",
+   "datum": "2026-12-11T11:04:20Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "PH werkt toe naar laatste wedstrijd van 2026: “Een mooie test voor ons”",
+   "link": "https://almelo1.nl/ph-werkt-toe-naar-laatste-wedstrijd-van-2026-een-mooie-test-voor-ons/",
+   "datum": "2026-12-11T09:52:21Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Zilveren jubileum voor glazenwasser Harry van ’t Oever",
+   "link": "https://almelo1.nl/zilveren-jubileum-voor-glazenwasser-harry-van-t-oever/",
+   "datum": "2026-12-11T08:39:20Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Bewoner met spoed naar ziekenhuis na brand in Almelo",
+   "link": "https://www.1twente.nl/artikel/6470509/bewoner-met-spoed-naar-ziekenhuis-na-brand-in-almelo",
+   "datum": "2026-12-11T07:55:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Arrestaties na vondst illegale sigarettenfabriek, opslaglocatie tabak in Oldenzaal",
+   "link": "https://www.oost.nl/nieuws/3729372/arrestaties-na-vondst-illegale-sigarettenfabriek-opslaglocatie-tabak-in-oldenzaal",
+   "datum": "2026-12-11T06:46:03Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Doelenkerstmarkt: zondag 13 december volop kerstsfeer in Rondje Noord",
+   "link": "https://almelo1.nl/doelenkerstmarkt-zondag-13-december-volop-kerstsfeer-in-rondje-noord/",
+   "datum": "2026-12-11T06:12:27Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Spoedreparaties A1 bij Hengelo in zomer definitief hersteld: 'Niet zonder overlast'",
+   "link": "https://www.oost.nl/nieuws/3729107/spoedreparaties-a1-bij-hengelo-in-zomer-definitief-hersteld-niet-zonder-overlast",
+   "datum": "2026-12-11T04:17:39Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Biobox Hengelo geen succesverhaal: gebruik blijft ver achter bij verwachtingen",
+   "link": "https://www.oost.nl/nieuws/3729001/biobox-hengelo-geen-succesverhaal-gebruik-blijft-ver-achter-bij-verwachtingen",
+   "datum": "2026-12-10T20:02:51Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Bestuurscrisis bij Twentse Schouwburg in Enschede: Raad van Commissarissen opgestapt",
+   "link": "https://www.oost.nl/nieuws/3729233/bestuurscrisis-bij-twentse-schouwburg-in-enschede-raad-van-commissarissen-opgestapt",
+   "datum": "2026-12-10T18:12:31Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Fietser gewond na aanrijding met auto in Almelo",
+   "link": "https://www.1twente.nl/artikel/6470074/fietser-gewond-na-aanrijding-met-auto-in-almelo",
+   "datum": "2026-12-10T17:57:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Heracles Almelo zonder zieke Jeff Reine-Adélaïde tegen FC Volendam",
+   "link": "https://almelo1.nl/vincent-heilmann-2/",
+   "datum": "2026-12-10T17:41:13Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Politie pakt verdachte op na vondst illegaal vuurwerk in Raalte, ook vondsten in Enschede",
+   "link": "https://www.oost.nl/nieuws/3729220/politie-pakt-verdachte-op-na-vondst-illegaal-vuurwerk-in-raalte-ook-vondsten-in-enschede",
+   "datum": "2026-12-10T17:38:40Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Zonnepark voor tweeduizend huishoudens in Zuna voorlopig van de baan",
+   "link": "https://www.oost.nl/nieuws/3729054/zonnepark-voor-tweeduizend-huishoudens-in-zuna-voorlopig-van-de-baan",
+   "datum": "2026-12-10T17:35:39Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Vrouw in eigen bed verkracht door haar broer (38): 'Ik ben veranderd en beschadigd'",
+   "link": "https://www.oost.nl/nieuws/3729129/vrouw-in-eigen-bed-verkracht-door-haar-broer-38-ik-ben-veranderd-en-beschadigd",
+   "datum": "2026-12-10T16:29:36Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "TEJO-huis Almelo genomineerd voor Vrijwilligersprijs Overijssel: ‘De lieve mensen zijn met meer’",
+   "link": "https://almelo1.nl/tejo-huis-almelo-genomineerd-voor-vrijwilligersprijs-overijssel-de-lieve-mensen-zijn-met-meer/",
+   "datum": "2026-12-10T16:26:35Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Afscheid van Amerikaanse techreuzen: Hellendoorn zet data in Twentse Cloud",
+   "link": "https://www.oost.nl/nieuws/3729028/afscheid-van-amerikaanse-techreuzen-hellendoorn-zet-data-in-twentse-cloud",
+   "datum": "2026-12-10T16:01:10Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Van Corneille tot Almelose stadsgezichten: Stedelijk Museum toont verborgen kunstschatten",
+   "link": "https://almelo1.nl/van-corneille-tot-almelose-stadsgezichten-stedelijk-museum-toont-verborgen-kunstschatten/",
+   "datum": "2026-12-10T14:02:21Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Geldprijs niet naar Heracles bij tweede periodetitel: ‘Ik snap er echt helemaal niets van’",
+   "link": "https://www.1twente.nl/artikel/6468145/geldprijs-niet-naar-heracles-bij-tweede-periodetitel-ik-snap-er-echt-helemaal-niets-van",
+   "datum": "2026-12-10T13:50:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Van chaletbouwer tot babykleertjes: deze bedrijven gingen failliet",
+   "link": "https://www.oost.nl/nieuws/3728338/van-chaletbouwer-tot-babykleertjes-deze-bedrijven-gingen-failliet",
+   "datum": "2026-12-10T11:51:06Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "TEJO-huis Almelo biedt jongeren laagdrempelige hulp: 'Cijfers depressiviteit zijn schokkend'",
+   "link": "https://www.1twente.nl/artikel/6467983/tejo-huis-almelo-biedt-jongeren-laagdrempelige-hulp-cijfers-depressiviteit-zijn-schokkend",
+   "datum": "2026-12-10T11:33:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "PVA pleit voor gesponsorde, openbare toiletten in Almelose binnenstad: drietje op Twentse toiletlijst moet beter",
+   "link": "https://www.1twente.nl/artikel/6467680/pva-pleit-voor-gesponsorde-openbare-toiletten-in-almelose-binnenstad-drietje-op-twentse-toiletlijst-moet-beter",
+   "datum": "2026-12-10T10:21:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Ongeregeldheden Twente- en AGF-fans in Denemarken, Nederlander voor de rechter",
+   "link": "https://www.oost.nl/nieuws/3728894/ongeregeldheden-twente-en-agf-fans-in-denemarken-nederlander-voor-de-rechter",
+   "datum": "2026-12-10T07:49:38Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Epilepsie-alarm geeft ouders Evi rust, maar ze krijgen geen vergoeding",
+   "link": "https://www.oost.nl/nieuws/3728034/epilepsie-alarm-geeft-ouders-evi-rust-maar-ze-krijgen-geen-vergoeding",
+   "datum": "2026-12-10T05:02:35Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "GGZ-medewerkers Dimence staken, behandelafspraken worden afgezegd",
+   "link": "https://www.oost.nl/nieuws/3728565/ggz-medewerkers-dimence-staken-behandelafspraken-worden-afgezegd",
+   "datum": "2026-12-10T04:02:05Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Preventief fouilleren blijft mogelijk in Enschede: 'Binnenstad is risicogebied'",
+   "link": "https://www.oost.nl/nieuws/3728710/preventief-fouilleren-blijft-mogelijk-in-enschede-binnenstad-is-risicogebied",
+   "datum": "2026-12-09T18:03:38Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Twee huurwoningen, duizenden reacties: Almelo test bijzondere warmtepomp",
+   "link": "https://www.oost.nl/nieuws/3727817/twee-huurwoningen-duizenden-reacties-almelo-test-bijzondere-warmtepomp",
+   "datum": "2026-12-09T18:03:15Z",
+   "bron": "Oost",
+   "almelo": true
+  },
+  {
+   "titel": "Zorgkosten flink gestegen in Overijssel, grootste toename in Dinkelland",
+   "link": "https://www.oost.nl/nieuws/3728705/zorgkosten-flink-gestegen-in-overijssel-grootste-toename-in-dinkelland",
+   "datum": "2026-12-09T17:01:16Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Bram van klaphamerdrama heeft permanent gedenkteken: 'Die plek is heilig voor ons'",
+   "link": "https://www.oost.nl/nieuws/3727583/bram-van-klaphamerdrama-heeft-permanent-gedenkteken-die-plek-is-heilig-voor-ons",
+   "datum": "2026-12-09T15:14:17Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Bij 160 bewoners van woonzorgcentrum De Posten komt er geen warm water uit de kraan",
+   "link": "https://www.oost.nl/nieuws/3728694/bij-160-bewoners-van-woonzorgcentrum-de-posten-komt-er-geen-warm-water-uit-de-kraan",
+   "datum": "2026-12-09T14:10:43Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Hengelose biobox blijft achter bij verwachtingen, slechts door een derde van hoogbouwbewoners gebruikt",
+   "link": "https://www.1twente.nl/artikel/6465412/hengelose-biobox-blijft-achter-bij-verwachtingen-opbrengst-nog-geen-tien-procent",
+   "datum": "2026-12-09T13:58:00Z",
+   "bron": "1Twente",
+   "almelo": false
+  },
+  {
+   "titel": "Almelose brillen krijgen tweede leven in Tanzania: 'Als je slecht ziet, doe je daar niet mee'",
+   "link": "https://www.1twente.nl/artikel/6465259/almelose-brillen-krijgen-tweede-leven-in-tanzania-als-je-slecht-ziet-doe-je-daar-niet-mee",
+   "datum": "2026-12-09T13:21:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Bouwen voor de toekomst, maar tegen welke prijs? Woningbouw en grondprijzen in Tubbergen onder de loep",
+   "link": "https://www.1twente.nl/artikel/6465802/bouwen-voor-de-toekomst-maar-tegen-welke-prijs-woningbouw-en-grondprijzen-in-tubbergen-onder-de-loep",
+   "datum": "2026-12-09T11:46:00Z",
+   "bron": "1Twente",
+   "almelo": false
+  },
+  {
+   "titel": "Enschedese wethouder stapt uit eigen advocatenbureau en gaat als zelfstandige verder: 'Elke schijn van belangenverstrengeling tegengaan'",
+   "link": "https://www.1twente.nl/artikel/6464977/enschedese-wethouder-stapt-uit-eigen-advocatenbureau-en-gaat-als-zelfstandige-verder-elke-schijn-van-belangenverstrengeling-tegengaan",
+   "datum": "2026-12-09T10:59:00Z",
+   "bron": "1Twente",
+   "almelo": false
+  },
+  {
+   "titel": "Van huis weggelopen meisje (13) uit Hengelo ontvoerd, verkracht en gedumpt in Almelo",
+   "link": "https://www.1twente.nl/artikel/6464710/van-huis-weggelopen-meisje-13-uit-hengelo-verkracht-en-gedumpt-in-almelo",
+   "datum": "2026-12-08T19:17:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Apotheker Lisette trekt aan de bel: 'Medicijntekorten ontzettend frustrerend’",
+   "link": "https://www.oost.nl/nieuws/3727682/apotheker-lisette-trekt-aan-de-bel-medicijntekorten-ontzettend-frustrerend",
+   "datum": "2026-12-08T18:01:40Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Almelo's wijkplatform vecht voor voortbestaan: 'Het vinden van vrijwilligers is lastig'",
+   "link": "https://www.1twente.nl/artikel/6464371/almelos-wijkplatform-vecht-voor-voortbestaan-het-vinden-van-vrijwilligers-is-lastig",
+   "datum": "2026-12-08T17:26:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "OM schetst gruwelijke nacht: weggelopen meisje (13) verkracht en op straat 'gedumpt'",
+   "link": "https://www.oost.nl/nieuws/3728373/om-schetst-gruwelijke-nacht-weggelopen-meisje-13-verkracht-en-op-straat-gedumpt",
+   "datum": "2026-12-08T16:45:52Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Nieuwe Omgevingsvisie Oldenzaal: Betekent ‘organische groei’ niet achteruitgang?",
+   "link": "https://www.1twente.nl/artikel/6463930/nieuwe-omgevingsvisie-oldenzaal-betekent-organische-groei-niet-achteruitgang",
+   "datum": "2026-12-08T16:25:00Z",
+   "bron": "1Twente",
+   "almelo": false
+  },
+  {
+   "titel": "Burgemeester over vondst 500 kilo vuurwerk in woning Vroomshoop: 'Zorgwekkend'",
+   "link": "https://www.oost.nl/nieuws/3728251/burgemeester-over-vondst-500-kilo-vuurwerk-in-woning-vroomshoop-zorgwekkend",
+   "datum": "2026-12-08T13:31:22Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Gedupeerde autobezitter vindt zijn gestolen Porsche terug, andere verdwenen klassieker nog spoorloos",
+   "link": "https://www.1twente.nl/artikel/6463369/eigenaar-vindt-zijn-porsche-terug-de-andere-gestolen-klassieker-nog-spoorloos",
+   "datum": "2026-12-08T12:37:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Weghorst, Van Rooij en Adelgaard missen laatste duels voor winterstop van FC Twente",
+   "link": "https://www.oost.nl/sport/3728231/weghorst-van-rooij-en-adelgaard-missen-laatste-duels-voor-winterstop-van-fc-twente",
+   "datum": "2026-12-08T12:07:43Z",
+   "bron": "Oost",
+   "almelo": false
+  }
+ ],
+ "kamer": [
+  {
+   "titel": "Regels betreffende de financiering van politieke partijen en transparantieregels met betrekking tot hun interne organisatie en financiën, evenals regels met betrekking tot het toezicht en het verbieden van politieke partijen (Wet op de politieke partijen) (36742) (antwoord 1e termijn + 2e termijn)",
+   "soort": "Wetgevingsoverleg",
+   "datum": "2026-12-14T10:00:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A05819",
+   "gemeente": true
+  },
+  {
+   "titel": "Tweeminutendebat Regulier Verblijf (CD 8/10)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-15T16:30:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A07458",
+   "gemeente": false
+  },
+  {
+   "titel": "Tweeminutendebat Vreemdelingen- en asielbeleid (CD 29/10)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-15T16:50:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08078",
+   "gemeente": true
+  },
+  {
+   "titel": "Regels over de marktordening van het aanbod van voorzieningen op verzorgingsplaatsen (Wet voorzieningen verzorgingsplaatsen) (36976)",
+   "soort": "Plenair debat (wetgeving)",
+   "datum": "2026-12-15T17:15:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A07702",
+   "gemeente": true
+  },
+  {
+   "titel": "Tweeminutendebat Participatiewet (CD 25/11)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-16T10:15:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08852",
+   "gemeente": true
+  },
+  {
+   "titel": "Tweeminutendebat Beleidsreactie op de evaluatie Wet ambulancezorgvoorzieningen (35471-45)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-16T10:45:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A07365",
+   "gemeente": true
+  },
+  {
+   "titel": "Tweeminutendebat Jongeren over stamceldonatie (28140-129)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-16T11:00:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A07919",
+   "gemeente": false
+  },
+  {
+   "titel": "Tweeminutendebat Toekomstbestendig Stelsel Geneesmiddelen (29477-995)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-16T11:20:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08314",
+   "gemeente": false
+  },
+  {
+   "titel": "Tweeminutendebat Drugspreventie/verslavingszorg (CD 26/11)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-16T11:50:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08982",
+   "gemeente": true
+  },
+  {
+   "titel": "Verkeersveiligheid",
+   "soort": "Commissiedebat",
+   "datum": "2026-12-16T13:00:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A02813",
+   "gemeente": true
+  },
+  {
+   "titel": "Publieke gezondheidszorg / pandemische paraatheid (incl. PAIS)",
+   "soort": "Commissiedebat",
+   "datum": "2026-12-16T13:30:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2023A04478",
+   "gemeente": true
+  },
+  {
+   "titel": "Wijziging van de Omgevingswet (spoedwet vervangen omgevingswaarden stikstofdepositie door omgevingswaarden stikstofemissie) (37052)",
+   "soort": "Plenair debat (wetgeving)",
+   "datum": "2026-12-16T14:00:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09457",
+   "gemeente": true
+  },
+  {
+   "titel": "Gevolgen AI voor het concurrentievermogen en de nationale veiligheid",
+   "soort": "Commissiedebat",
+   "datum": "2026-12-16T15:00:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07284",
+   "gemeente": true
+  },
+  {
+   "titel": "Tweeminutendebat Mondiale gezondheid (CD 5/11)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-17T10:16:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08319",
+   "gemeente": false
+  },
+  {
+   "titel": "Tweeminutendebat Wapenexportbeleid (CD 18/11)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-17T10:35:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08593",
+   "gemeente": false
+  },
+  {
+   "titel": "Tweeminutendebat Raad Buitenlandse Zaken Handel van 30 november 2026 (CD 19/11)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-17T10:55:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08689",
+   "gemeente": false
+  },
+  {
+   "titel": "Tweeminutendebat EU-uitbreiding (CD 26/11)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-17T11:15:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08981",
+   "gemeente": false
+  },
+  {
+   "titel": "Tweeminutendebat Voortgang en evaluatie missies (CD 29/10)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-17T11:40:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08079",
+   "gemeente": false
+  },
+  {
+   "titel": "Tweeminutendebat IVD-aangelegenheden (CD 3/9)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-17T12:00:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A06331",
+   "gemeente": false
+  },
+  {
+   "titel": "Tweeminutendebat Integriteit openbaar bestuur (CD 24/9)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-17T12:20:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A07161",
+   "gemeente": false
+  },
+  {
+   "titel": "Tweeminutendebat Burgerschap en participatieve democratie (CD 1/10)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-17T12:40:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A07363",
+   "gemeente": true
+  },
+  {
+   "titel": "Tweeminutendebat Slavernijverleden (CD 15/10)",
+   "soort": "Plenair debat (tweeminutendebat)",
+   "datum": "2026-12-17T13:00:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A07867",
+   "gemeente": false
+  },
+  {
+   "titel": "Debat over energiearmoede",
+   "soort": "Plenair debat (debat)",
+   "datum": "2026-12-17T15:00:00+01:00",
+   "bron": "Tweede Kamer",
+   "link": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08334",
+   "gemeente": true
+  }
+ ],
+ "landelijk": [
+  {
+   "titel": "Kabinet wil tijdelijke huurcontracten toch weer meer mogelijk maken",
+   "link": "https://nos.nl/l/2643374",
+   "datum": "2026-12-11T16:49:23Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Jetten over miljoen satellieten van Musk: 'Dit moeten we niet willen'",
+   "link": "https://nos.nl/l/2643365",
+   "datum": "2026-12-11T16:32:14Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Podcast De Stemming: schoolpleinniveau, een Russische schoen en een verlengsnoertje",
+   "link": "https://nos.nl/l/2643342",
+   "datum": "2026-12-11T14:00:21Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Ministerraad hakt knoop door: twee grote kerncentrales in Zeeland",
+   "link": "https://nos.nl/l/2643341",
+   "datum": "2026-12-11T13:55:02Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Waarom een Amerikaans wetsvoorstel de Nederlandse chipmachinemaker ASML pijn doet",
+   "link": "https://nos.nl/l/2643209",
+   "datum": "2026-12-10T16:41:24Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Kamer stemt in met begrotingen minderheidskabinet, alleen landbouw volgt nog",
+   "link": "https://nos.nl/l/2643208",
+   "datum": "2026-12-10T16:23:17Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Producten met suiker worden vanaf 2030 duurder door extra belasting, tot wel 71 procent erbij",
+   "link": "https://nos.nl/l/2643185",
+   "datum": "2026-12-10T14:33:29Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Ton Heerts voorgedragen als Nationale ombudsman",
+   "link": "https://nos.nl/l/2643177",
+   "datum": "2026-12-10T12:53:43Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Brussel is akkoord: geen stikstofvergunning nodig voor uitbreiding stroomnet",
+   "link": "https://nos.nl/l/2643164",
+   "datum": "2026-12-10T10:04:54Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Kabinet: scenario dat ander land achter waterstoflek zit 'nadrukkelijk op tafel'",
+   "link": "https://nos.nl/l/2643156",
+   "datum": "2026-12-10T08:47:58Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Voorstel inkomensafhankelijke hulp wordt na jaren besproken in de Tweede Kamer",
+   "link": "https://nos.nl/l/2643149",
+   "datum": "2026-12-10T08:12:27Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Alle begrotingen minderheidskabinet rond, nog slag om de beeldvorming",
+   "link": "https://nos.nl/l/2643073",
+   "datum": "2026-12-09T17:41:26Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Kamerleden ontevreden over 'kat-en-muisspel' op sociale media: 'Word er beetje chagrijnig van'",
+   "link": "https://nos.nl/l/2643039",
+   "datum": "2026-12-09T13:50:52Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Minister geschokt door groeiende groep daklozen: 'Er is niet één antwoord op'",
+   "link": "https://nos.nl/l/2643033",
+   "datum": "2026-12-09T12:58:02Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Interne VVD-verkiezing begonnen, Weekers bevestigt gedoe rond voordracht",
+   "link": "https://nos.nl/l/2643030",
+   "datum": "2026-12-09T12:44:04Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Frictie binnen VVD door 'niet rechtsgeldige' kandidatuur van Weekers",
+   "link": "https://nos.nl/l/2642958",
+   "datum": "2026-12-08T22:36:02Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Tweede Kamer wil sneller verbod op neonazistische groeperingen",
+   "link": "https://nos.nl/l/2642948",
+   "datum": "2026-12-08T21:39:27Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Kabinet komt met maatregelen om kwaliteit rijschoolbranche te verhogen",
+   "link": "https://nos.nl/l/2642915",
+   "datum": "2026-12-08T16:53:36Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Pro en Volt: afspraken met kabinet over verlagen energierekening",
+   "link": "https://nos.nl/l/2642897",
+   "datum": "2026-12-08T14:15:02Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Belastingvrije personeelskorting nog niet gered, ondanks verzet Eerste Kamer",
+   "link": "https://nos.nl/l/2642890",
+   "datum": "2026-12-08T13:47:12Z",
+   "bron": "NOS"
+  }
+ ],
+ "eerstekamer": []
+}
