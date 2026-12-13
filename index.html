@@ -306,6 +306,7 @@ const DAYS = ["zo","ma","di","wo","do","vr","za"];
 const fmtTime = d => String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0");
 const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
+let MORE_OPEN = false;
 function renderAgenda(){
   const now = new Date();
   const list = document.getElementById("eventList");
@@ -323,7 +324,12 @@ function renderAgenda(){
   const sorted = [...EVENTS].sort((a,b) => a.t.localeCompare(b.t));
   const done = sorted.filter(isPast);
   list.innerHTML = (done.length ? `<details class="card old"><summary>Eerdere items (${done.length})</summary><div class="stack" style="margin-top:10px">${done.map(item).join("")}</div></details>` : "")
-    + sorted.filter(e => !isPast(e)).map(item).join("");
+    + (() => { const up = sorted.filter(e => !isPast(e)), N = 5;
+        if(up.length <= N+1) return up.map(item).join("");
+        return up.slice(0,N).map(item).join("")
+          + `<details class="card old" id="moreEv"${MORE_OPEN?" open":""}><summary>Toon meer agendapunten (${up.length-N})</summary><div class="stack" style="margin-top:10px">${up.slice(N).map(item).join("")}</div></details>`; })();
+  const more = document.getElementById("moreEv");
+  if(more) more.addEventListener("toggle", () => { MORE_OPEN = more.open; });
   const next = EVENTS.find(e => new Date(e.end||e.t) >= now);
   const card = document.getElementById("nextCard");
   if(!next){ card.innerHTML = `<div class="label">Eerstvolgende</div><h3>Geen geplande items</h3><p style="margin:0">De agenda wordt bijgewerkt na de begrotingsbehandeling.</p>`; return; }
@@ -586,7 +592,9 @@ async function loadData(){
     HER = d.heracles && d.heracles.voorkeuren || {};
     const docs = Array.isArray(d.docs) ? d.docs : [];
     document.getElementById("docsBox").hidden = !docs.length;
-    document.getElementById("docList").innerHTML = docs.map(x => `<div class="card"><h3><a href="${esc(x.link||"#")}" target="_blank" rel="noopener">${esc(x.titel||"Document")}</a></h3><p class="src" style="margin:2px 0 0">${esc([x.datum,x.van].filter(Boolean).join(" · "))}${x.kern?" — "+esc(x.kern):""}</p></div>`).join("");
+    const dc = x => `<div class="card"><h3><a href="${esc(x.link||"#")}" target="_blank" rel="noopener">${esc(x.titel||"Document")}</a></h3><p class="src" style="margin:2px 0 0">${esc([x.datum,x.van].filter(Boolean).join(" · "))}${x.kern?" — "+esc(x.kern):""}</p></div>`;
+    document.getElementById("docList").innerHTML = docs.length <= 4 ? docs.map(dc).join("")
+      : docs.slice(0,3).map(dc).join("") + `<details class="card old"><summary>Toon meer documenten (${docs.length-3})</summary><div class="stack" style="margin-top:10px">${docs.slice(3).map(dc).join("")}</div></details>`;
     renderAgenda(); renderTodos(); renderHeracles();
     return d.bijgewerkt || "";
   }catch(e){ return null; }
