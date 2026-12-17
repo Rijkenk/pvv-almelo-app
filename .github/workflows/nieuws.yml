@@ -19,13 +19,13 @@ jobs:
       - name: Vorige stand ophalen
         run: |
           mkdir -p out
-          if git fetch -q --depth=1 origin nieuws-data; then git show FETCH_HEAD:nieuws.json > vorige.json; else echo '{}' > vorige.json; fi
+          if git fetch -q --depth=1 origin nieuws-data; then git show FETCH_HEAD:nieuws.json > vorige.json; git show FETCH_HEAD:pvv.json > vorige-pvv.json 2>/dev/null || echo '{}' > vorige-pvv.json; else echo '{}' > vorige.json; echo '{}' > vorige-pvv.json; fi
       - name: Koppen ophalen
         run: python3 scripts/nieuws.py vorige.json out/nieuws.json
       - name: iBabs-kalender ophalen
         run: python3 scripts/ibabs.py out/ibabs.json || (git show FETCH_HEAD:ibabs.json > out/ibabs.json 2>/dev/null || echo '{"events":[]}' > out/ibabs.json)
       - name: PVV-moties en -vragen ophalen (voor de website)
-        run: python3 scripts/ibabs_pvv.py out/pvv.json || (git show FETCH_HEAD:pvv.json > out/pvv.json 2>/dev/null || echo '{"moties":[],"amendementen":[],"vragen":[]}' > out/pvv.json)
+        run: python3 scripts/ibabs_pvv.py out/pvv.json vorige-pvv.json || (git show FETCH_HEAD:pvv.json > out/pvv.json 2>/dev/null || echo '{"moties":[],"amendementen":[],"vragen":[]}' > out/pvv.json)
       - name: Publiceren op branch nieuws-data
         working-directory: out
         run: |

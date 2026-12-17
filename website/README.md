@@ -5,3 +5,4 @@
 - `live_url` in website.json: vul een livestream-link in als die er is; dan wordt de knop op vergaderdagen "Kijk live mee".
 
 In Joomla: zie website-automatisch/PLAKBLOKKEN-KLAAR.txt in de projectmap. Homepage: module met `<div class="pvv-raadblok-home">...</div>`; Nieuws-overzicht (pagina-klasse pvv-nieuws) krijgt het brede blok vanzelf.
+- Pagina Schriftelijke vragen (/almelo/index.php/nieuws/schriftelijke-vragen): plakblok met `<div class="pvv-vg">` (vaste lijst als terugval). `raadblok.js` vervangt die door kaarten uit `pvv.json` (branch nieuws-data): alle PVV-vragen uit iBabs met PDF van de vragen en het antwoord van het college, tellers en filters. Nieuwe vragen en antwoorden verschijnen vanzelf (workflow elk uur).

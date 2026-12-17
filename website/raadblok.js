@@ -388,8 +388,127 @@
     }).catch(function () {});
   }
 
+  // ---------- Pagina Schriftelijke vragen: volledig uit iBabs (pvv.json), incl. antwoord college ----------
+  // Joomla: <div class="pvv-vg">...vaste lijst als terugval...</div>. Lukt ophalen, dan wordt de inhoud vervangen.
+  var VG_CSS =
+    ".pvv-vgw{color:#102554;line-height:1.45}.pvv-vgw *{box-sizing:border-box}" +
+    ".pvv-vgw .vg-tel{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin:6px 0 26px}" +
+    ".pvv-vgw .vg-t{background:#102554;border-radius:10px;padding:18px 20px;text-align:center}" +
+    ".pvv-vgw .vg-t b{display:block;color:#ffcc00;font-size:38px;font-weight:900;line-height:1}" +
+    ".pvv-vgw .vg-t span{display:block;color:#fff;font-size:14px;margin-top:6px}" +
+    ".pvv-vgw .vg-fk{display:inline-block;background:#fff;border:2px solid #102554;color:#102554;font-weight:700;font-size:14px;padding:8px 16px;border-radius:30px;cursor:pointer;margin:0 6px 8px 0;font-family:inherit}" +
+    ".pvv-vgw .vg-fk:hover{background:#e8edf7}.pvv-vgw .vg-fk.aan{background:#102554;color:#fff}" +
+    ".pvv-vgw .vg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;margin-top:14px}" +
+    ".pvv-vgw .vg-k{background:#fff;border-radius:10px;box-shadow:0 4px 18px rgba(16,37,84,.10);border-top:5px solid #1f8a4c;padding:20px 22px;display:flex;flex-direction:column}" +
+    ".pvv-vgw .vg-k.open{border-top-color:#ffcc00}" +
+    ".pvv-vgw .vg-r1{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}" +
+    ".pvv-vgw .vg-kick{color:#e30613;font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase}" +
+    ".pvv-vgw .vg-lab{background:#1f8a4c;color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px;white-space:nowrap;flex-shrink:0}" +
+    ".pvv-vgw .open .vg-lab{background:#ffcc00;color:#102554}" +
+    ".pvv-vgw h3.vg-h,.pvv-vgw .vg-h{text-transform:none!important;font-family:inherit!important;letter-spacing:0!important;margin:0 0 8px!important;color:#102554!important;font-size:19px!important;font-weight:800;line-height:1.3}" +
+    ".pvv-vgw .vg-p{margin:0 0 4px;color:#5a6275;font-size:14px}" +
+    ".pvv-vgw .vg-kn{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px}" +
+    ".pvv-vgw .vg-kn a{display:inline-block;background:#102554;color:#fff!important;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.05em;padding:9px 16px;border-radius:6px;text-decoration:none!important}" +
+    ".pvv-vgw .vg-kn a.rood{background:#e30613}" +
+    ".pvv-vgw .vg-meer{display:block;margin:26px auto 0;background:#fff;border:2px solid #102554;color:#102554;font-weight:700;font-size:14px;padding:10px 22px;border-radius:30px;cursor:pointer;font-family:inherit}" +
+    ".pvv-vgw .vg-bron{margin:22px 0 0;font-size:13px;color:#5a6275}.pvv-vgw .vg-bron a{color:#102554}";
+  var VG_EERST = 12; // daarna knop "Toon oudere vragen"
+
+  function isoDatum(s) { var m = /^(\d{4})-(\d\d)-(\d\d)/.exec(s || ""); return m ? new Date(+m[1], m[2] - 1, +m[3]) : null; }
+  function kortDatum(d) { return d.getDate() + " " + MAANDEN[d.getMonth()] + " " + d.getFullYear(); }
+  function fractieNaam(f) {
+    f = String(f || "").replace(/^Fractie\s+/i, "").trim();
+    return /^democraten\.?nu$/i.test(f) ? "Democraten.Nu" : f;
+  }
+  function vraagKaart(v) {
+    var d = isoDatum(v.datum), b = isoDatum(v.beantwoord);
+    var klaar = !!(b || v.antwoord_pdf);
+    var k = el("div", "vg-k" + (klaar ? "" : " open"));
+    k.setAttribute("data-status", klaar ? "beantwoord" : "open");
+    var r1 = el("div", "vg-r1");
+    r1.appendChild(el("span", "vg-kick", "Vragen · " + (d ? kortDatum(d) : "")));
+    r1.appendChild(el("span", "vg-lab", klaar ? "Beantwoord" : "Wacht op antwoord"));
+    k.appendChild(r1);
+    k.appendChild(el("h3", "vg-h", v.kop || v.titel || "Schriftelijke vragen"));
+    var anderen = (v.fracties || []).map(fractieNaam).filter(function (f) { return !/^PVV$/i.test(f); });
+    k.appendChild(el("p", "vg-p", "Gesteld door PVV" + (anderen.length ? " samen met " + anderen.join(" en ").replace(/ en (?=.* en )/g, ", ") : "")));
+    if (klaar && b && d) {
+      k.appendChild(el("p", "vg-p", "Antwoord college: " + kortDatum(b) + " (na " + Math.round((b - d) / 864e5) + " dagen)"));
+    } else if (!klaar && d) {
+      var uiterlijk = new Date(+d + 30 * 864e5);
+      k.appendChild(el("p", "vg-p", "Het college antwoordt binnen 30 dagen (uiterlijk " + kortDatum(uiterlijk) + ")."));
+    }
+    var kn = el("div", "vg-kn");
+    function knop(tekst, href, rood) {
+      if (!href) return;
+      var a = el("a", rood ? "rood" : null, tekst); a.href = href; a.target = "_blank"; a.rel = "noopener"; kn.appendChild(a);
+    }
+    knop("De vragen", v.vraag_pdf || v.link);
+    knop("Het antwoord", v.antwoord_pdf, true);
+    k.appendChild(kn);
+    return k;
+  }
+  function vragenPagina() {
+    var box = document.querySelector(".pvv-vg");
+    if (!box || box.getAttribute("data-auto") || !window.fetch) return;
+    box.setAttribute("data-auto", "1");
+    haal(PVVDATA).then(function (data) {
+      var vragen = (data.vragen || []).filter(function (v) { return isoDatum(v.datum); });
+      vragen.sort(function (a, b) { return a.datum < b.datum ? 1 : a.datum > b.datum ? -1 : 0; });
+      if (!vragen.length) return; // terugval-lijst blijft staan
+      if (!document.getElementById("pvv-vg-css")) {
+        var s = document.createElement("style"); s.id = "pvv-vg-css"; s.textContent = VG_CSS; document.head.appendChild(s);
+      }
+      var w = el("div", "pvv-vgw");
+      var nBeantw = vragen.filter(function (v) { return v.beantwoord || v.antwoord_pdf; }).length;
+      var nSamen = vragen.filter(function (v) { return (v.fracties || []).length > 1; }).length;
+      var eerste = isoDatum(vragen[vragen.length - 1].datum).getFullYear();
+      var tel = el("div", "vg-tel");
+      [[vragen.length, "schriftelijke vragen sinds " + eerste], [nBeantw, "beantwoord door het college"], [vragen.length - nBeantw, "wachten op antwoord"], [nSamen, "samen met andere fracties"]].forEach(function (t) {
+        if (!t[0]) return;
+        var c = el("div", "vg-t"); c.appendChild(el("b", null, String(t[0]))); c.appendChild(el("span", null, t[1])); tel.appendChild(c);
+      });
+      w.appendChild(tel);
+      var bar = el("div"), grid = el("div", "vg-grid"), filter = "alles", alles = false;
+      var meer = el("button", "vg-meer", "Toon oudere vragen");
+      meer.type = "button";
+      function toon() {
+        var n = 0;
+        Array.prototype.forEach.call(grid.children, function (k) {
+          var past = filter === "alles" || k.getAttribute("data-status") === filter;
+          if (past) n++;
+          k.style.display = past && (alles || filter !== "alles" || n <= VG_EERST) ? "" : "none";
+        });
+        meer.style.display = !alles && filter === "alles" && n > VG_EERST ? "" : "none";
+      }
+      [["alles", "Alles"], ["beantwoord", "Beantwoord"], ["open", "Wacht op antwoord"]].forEach(function (f) {
+        var b = el("button", "vg-fk" + (f[0] === "alles" ? " aan" : ""), f[1]);
+        b.type = "button";
+        b.onclick = function () {
+          filter = f[0];
+          Array.prototype.forEach.call(bar.children, function (x) { x.className = "vg-fk"; });
+          b.className = "vg-fk aan"; toon();
+        };
+        bar.appendChild(b);
+      });
+      w.appendChild(bar);
+      vragen.forEach(function (v) { grid.appendChild(vraagKaart(v)); });
+      w.appendChild(grid);
+      meer.onclick = function () { alles = true; toon(); };
+      w.appendChild(meer);
+      var bron = el("p", "vg-bron", "Bron: ");
+      var a = el("a", null, "overzicht schriftelijke vragen in het raadsinformatiesysteem van de gemeente Almelo");
+      a.href = "https://almelo.bestuurlijkeinformatie.nl/Reports/Details/cc01393a-2759-45af-b76a-92d702156ac8"; a.target = "_blank"; a.rel = "noopener";
+      bron.appendChild(a); bron.appendChild(document.createTextNode(". Deze lijst werkt zichzelf bij."));
+      w.appendChild(bron);
+      box.innerHTML = ""; box.appendChild(w);
+      toon();
+    }).catch(function () {});
+  }
+
   function start() {
     motiesPagina();
+    vragenPagina();
     autoNieuws();
     naarZijkolom();
     var boxes = document.querySelectorAll(".pvv-raadblok, .pvv-raadblok-home, .pvv-raadblok-nieuws");
