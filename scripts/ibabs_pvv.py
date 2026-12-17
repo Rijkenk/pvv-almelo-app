@@ -6,7 +6,7 @@ Een stuk telt mee als "PVV" bij de indieners, mede-indieners of fracties staat.
 Bij schriftelijke vragen worden ook de PDF's (vragen en antwoord college) opgezocht op de iBabs-itempagina.
 Met vorige.json worden vragen die al een antwoord-PDF hadden niet opnieuw opgevraagd.
 """
-import datetime as dt, html, json, re, sys, urllib.parse, urllib.request
+import datetime as dt, html, json, re, sys, time, urllib.parse, urllib.request
 
 BASIS = "https://almelo.bestuurlijkeinformatie.nl"
 UA = {"User-Agent": "pvv-almelo-app/1.0", "X-Requested-With": "XMLHttpRequest",
@@ -19,14 +19,25 @@ RAPPORTEN = {
 PVV = re.compile(r"(^|[^A-Za-z])(PVV|Partij voor de Vrijheid)([^A-Za-z]|$)")
 
 
+def ophalen(req, pogingen=4):
+    """iBabs verbreekt soms de verbinding: een paar keer opnieuw proberen."""
+    for i in range(pogingen):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read().decode("utf-8", "replace")
+        except Exception:
+            if i == pogingen - 1:
+                raise
+            time.sleep(3 * (i + 1))
+
+
 def rijen(rapport):
     uit, start = [], 0
     while True:
         body = urllib.parse.urlencode({"draw": 1, "start": start, "length": 100,
                                        "order[0][column]": 0, "order[0][dir]": "desc"}).encode()
         req = urllib.request.Request(f"{BASIS}/Reports/GetReportData/{rapport}", data=body, headers=UA)
-        with urllib.request.urlopen(req, timeout=30) as r:
-            d = json.loads(r.read().decode("utf-8", "replace"))
+        d = json.loads(ophalen(req))
         uit += d.get("data", [])
         start += 100
         if start >= int(d.get("recordsTotal") or 0) or not d.get("data"):
@@ -58,8 +69,7 @@ def kop(t):
 def documenten(rij_id):
     """[(naam, documentId)] van de bijlagen op de itempagina."""
     req = urllib.request.Request(f"{BASIS}/Reports/Item/{rij_id}", headers={"User-Agent": UA["User-Agent"]})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        s = r.read().decode("utf-8", "replace")
+    s = ophalen(req, 2)
     uit = []
     for m in re.finditer(r'<a[^>]+href="/Reports/Document/[^"?]+\?documentId=([0-9a-f-]{36})"[^>]*>(.*?)</a>', s, re.S):
         naam = html.unescape(re.sub(r"<[^>]+>", " ", m.group(2)))
