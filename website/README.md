@@ -6,3 +6,8 @@
 
 In Joomla: zie website-automatisch/PLAKBLOKKEN-KLAAR.txt in de projectmap. Homepage: module met `<div class="pvv-raadblok-home">...</div>`; Nieuws-overzicht (pagina-klasse pvv-nieuws) krijgt het brede blok vanzelf.
 - Pagina Schriftelijke vragen (/almelo/index.php/nieuws/schriftelijke-vragen): plakblok met `<div class="pvv-vg">` (vaste lijst als terugval). `raadblok.js` vervangt die door kaarten uit `pvv.json` (branch nieuws-data): alle PVV-vragen uit iBabs met PDF van de vragen en het antwoord van het college, tellers en filters. Nieuwe vragen en antwoorden verschijnen vanzelf (workflow elk uur).
+
+## In de media (automatisch)
+- `scripts/media.py` zoekt elk uur in de feeds van 1Twente, Almelo1 en Oost naar berichten over de PVV-fractie Almelo (fractienamen, "PVV-fractie", "fractie van de PVV" e.d. in combinatie met Almelo) en schrijft `media.json` op branch `nieuws-data`. Alleen kop, datum, bron en link.
+- `raadblok.js` toont de lijst vanzelf bovenaan `/almelo/index.php/nieuws/in-de-media` (ook `in-de-media-1`) (of in `<div class="pvv-media"></div>`).
+- Onterechte treffer verbergen: zet de link in `website.json` onder `media_verbergen`.
