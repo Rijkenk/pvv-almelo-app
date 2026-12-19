@@ -1,0 +1,498 @@
+{
+ "bijgewerkt": "2026-12-19T15:28:03Z",
+ "status": {
+  "lokaal": {
+   "ok": true,
+   "sinds": "2026-12-19T15:28:03Z"
+  },
+  "kamer": {
+   "ok": true,
+   "sinds": "2026-12-19T15:28:03Z"
+  },
+  "landelijk": {
+   "ok": true,
+   "sinds": "2026-12-19T15:28:03Z"
+  },
+  "eerstekamer": {
+   "ok": false,
+   "fout": "geen feed gevonden",
+   "sinds": ""
+  }
+ },
+ "lokaal": [
+  {
+   "titel": "Patiënten moeten mogelijk zelf betalen: geen contract ZGT met Zilveren Kruis",
+   "link": "https://www.oost.nl/nieuws/3732789/patienten-moeten-mogelijk-zelf-betalen-geen-contract-zgt-met-zilveren-kruis",
+   "datum": "2026-12-19T13:33:12Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Zeventien jaar strijd, maar geen startfeestje bij bouw Enschedese moskee | Uit de wandelgangen",
+   "link": "https://www.1twente.nl/artikel/6486625/zeventien-jaar-strijd-maar-geen-startfeestje-bij-bouw-enschedese-moskee-uit-de-wandelgangen",
+   "datum": "2026-12-19T12:37:00Z",
+   "bron": "1Twente",
+   "almelo": false
+  },
+  {
+   "titel": "Nieuwe generatie midwinterhoornblazers laat van zich horen in Losser",
+   "link": "https://www.oost.nl/cultuur/3724183/nieuwe-generatie-midwinterhoornblazers-laat-van-zich-horen-in-losser",
+   "datum": "2026-12-19T11:01:22Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Warmtenet kost Hengelose huishoudens straks bijna 40 euro per maand extra: 'Waarom straffen we onze inwoners?'",
+   "link": "https://www.1twente.nl/artikel/6484765/warmtenet-kost-hengelose-huishoudens-bijna-40-euro-per-maand-extra-in-2027",
+   "datum": "2026-12-19T11:00:00Z",
+   "bron": "1Twente",
+   "almelo": false
+  },
+  {
+   "titel": "Motorcrosser Kyshara Das: 'Een leven als normaal meisje was niets voor mij'",
+   "link": "https://www.oost.nl/sport/3730955/motorcrosser-kyshara-das-een-leven-als-normaal-meisje-was-niets-voor-mij",
+   "datum": "2026-12-19T09:21:18Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Reddingkussen niet nodig bij in veiligheid brengen vrouw op Almelose parkeergarage",
+   "link": "https://www.1twente.nl/artikel/6486751/reddingkussen-niet-nodig-bij-in-veiligheid-brengen-vrouw-op-almelose-parkeergarage",
+   "datum": "2026-12-19T08:51:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Welke planten bloeien er nog in de winter? Natuurhus Almelo gaat weer op plantenjacht",
+   "link": "https://almelo1.nl/welke-planten-bloeien-er-nog-in-de-winter-natuurhus-almelo-gaat-weer-op-plantenjacht/",
+   "datum": "2026-12-19T07:37:00Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Knarrenhof gaat om harde knaken, niet alleen om idealisme",
+   "link": "https://www.oost.nl/nieuws/3732003/knarrenhof-gaat-om-harde-knaken-niet-alleen-om-idealisme",
+   "datum": "2026-12-19T05:05:07Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Heracles sluit eerste seizoenshelft af met overtuigende 0-3 zege op De Graafschap",
+   "link": "https://almelo1.nl/heracles-sluit-eerste-seizoenshelft-af-met-overtuigende-0-3-zege-op-de-graafschap/",
+   "datum": "2026-12-18T21:08:18Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Eternit uit Goor wil strafzaak rond asbestdoden van tafel",
+   "link": "https://www.oost.nl/nieuws/3732305/eternit-uit-goor-wil-strafzaak-rond-asbestdoden-van-tafel",
+   "datum": "2026-12-18T19:05:29Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Ophef om parkeerboete in Haaksbergen: 'Ik ga zeker bezwaar aantekenen'",
+   "link": "https://www.oost.nl/nieuws/3732439/ophef-om-parkeerboete-in-haaksbergen-ik-ga-zeker-bezwaar-aantekenen",
+   "datum": "2026-12-18T18:29:51Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Kwetsbare oudere in Oldenzaal beroofd van bankpas; deze man neemt er geld mee op",
+   "link": "https://www.oost.nl/nieuws/3729195/kwetsbare-oudere-in-oldenzaal-beroofd-van-bankpas-deze-man-neemt-er-geld-mee-op",
+   "datum": "2026-12-18T17:01:52Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Aadorp vervangt AED-kast na problemen tijdens reanimatieoproep",
+   "link": "https://almelo1.nl/aadorp-vervangt-aed-kast-na-problemen-tijdens-reanimatieoproep/",
+   "datum": "2026-12-18T15:47:00Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Roltrap op station Hengelo blijft nog weken stilstaan",
+   "link": "https://www.oost.nl/nieuws/3732505/roltrap-op-station-hengelo-blijft-nog-weken-stilstaan",
+   "datum": "2026-12-18T14:53:54Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Twenterand boos over extra asielopvang: 'We nemen onze verantwoordelijkheid'",
+   "link": "https://www.oost.nl/nieuws/3732450/twenterand-boos-over-extra-asielopvang-we-nemen-onze-verantwoordelijkheid",
+   "datum": "2026-12-18T14:10:13Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Hogere inkomens gaan meer betalen voor Wmo-hulp: ook gevolgen voor inwoners van Almelo",
+   "link": "https://almelo1.nl/hogere-inkomens-gaan-meer-betalen-voor-wmo-hulp-ook-gevolgen-voor-inwoners-van-almelo/",
+   "datum": "2026-12-18T13:24:00Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Brug en sluis Aadorp ruim drie maanden dicht: tijdelijke brug voor fietsers en voetgangers",
+   "link": "https://almelo1.nl/brug-en-sluis-aadorp-ruim-drie-maanden-dicht-tijdelijke-brug-voor-fietsers-en-voetgangers/",
+   "datum": "2026-12-18T10:39:00Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Hengelo vestigt hoop op Twentse burgemeesters om spoedpost huisartsen te behouden",
+   "link": "https://www.1twente.nl/artikel/6484324/hengelo-vestigt-hoop-op-twentse-burgemeesters-om-spoedpost-huisartsen-te-behouden",
+   "datum": "2026-12-18T10:32:00Z",
+   "bron": "1Twente",
+   "almelo": false
+  },
+  {
+   "titel": "Borne worstelt met vol stroomnet: 'Zo weet je niet waar je aan toe bent'",
+   "link": "https://www.oost.nl/nieuws/3731900/borne-worstelt-met-vol-stroomnet-zo-weet-je-niet-waar-je-aan-toe-bent",
+   "datum": "2026-12-18T10:28:53Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Basisschool in Hengelo laat kinderen thuis, overleden persoon gevonden",
+   "link": "https://www.oost.nl/nieuws/3732172/basisschool-in-hengelo-laat-kinderen-thuis-overleden-persoon-gevonden",
+   "datum": "2026-12-18T09:01:22Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Van Stadstheater tot Hofkeshuis: een jaar vol discussie over cultuur in Almelo",
+   "link": "https://almelo1.nl/van-stadstheater-tot-hofkeshuis-een-jaar-vol-discussie-over-cultuur-in-almelo/",
+   "datum": "2026-12-18T08:46:00Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Heracles gaat voor unieke prestatie: 'Nog nooit gebeurd'",
+   "link": "https://www.1twente.nl/artikel/6483283/heracles-gaat-voor-unieke-prestatie-is-nog-nooit-gebeurd",
+   "datum": "2026-12-18T08:14:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Politie houdt ook in Almelo alcoholcontroles en komende dagen volgen er meer acties",
+   "link": "https://www.1twente.nl/artikel/6484795/politie-houdt-ook-in-almelo-alcoholcontroles-en-er-volgen-meer-acties-komende-dagen",
+   "datum": "2026-12-18T07:43:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Laatste raad 2026 in Tubbergen: van bouwplannen Reutum tot centrum Tubbergen",
+   "link": "https://www.1twente.nl/artikel/6478981/van-bouwplannen-in-reutum-tot-het-centrum-van-tubbergen-dit-bespreekt-de-raad-tijdens-de-laatste-raadsvergadering-van-dit-kalenderjaar",
+   "datum": "2026-12-18T06:30:00Z",
+   "bron": "1Twente",
+   "almelo": false
+  },
+  {
+   "titel": "Kaliber biedt korte creatieve cursussen: ‘Begin 2027 met iets nieuws’",
+   "link": "https://almelo1.nl/kaliber-biedt-korte-creatieve-cursussen-begin-2027-met-iets-nieuws/",
+   "datum": "2026-12-18T06:18:00Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Politie kijkt in het geheim mee in groepsapps en vindt 776 kilo vuurwerk in Twente",
+   "link": "https://www.oost.nl/nieuws/3731992/politie-kijkt-in-het-geheim-mee-in-groepsapps-en-vindt-776-kilo-vuurwerk-in-twente",
+   "datum": "2026-12-18T05:58:00Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Zorgpersoneel hard nodig, maar aantal Twentse zorgstudenten daalt fors",
+   "link": "https://www.oost.nl/nieuws/3731746/zorgpersoneel-hard-nodig-maar-aantal-twentse-zorgstudenten-daalt-fors",
+   "datum": "2026-12-18T05:02:29Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Enschede gaat daklozen voor de nacht onderbrengen bij opvang voor Oekraïners",
+   "link": "https://www.oost.nl/nieuws/3731832/enschede-gaat-daklozen-voor-de-nacht-onderbrengen-bij-opvang-voor-oekrainers",
+   "datum": "2026-12-17T19:58:18Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Almelose fotograaf Ilona is Storyteller of the Year (Family): ‘Een waardevolle erkenning’",
+   "link": "https://www.1twente.nl/artikel/6483349/almelose-fotograaf-ilona-uitgeroepen-tot-storyteller-of-the-year-waardevolle-erkenning",
+   "datum": "2026-12-17T18:17:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Ruim 60 meter stroomkabel voor nieuwe CT-scanner gestolen bij MST Oldenzaal",
+   "link": "https://www.oost.nl/nieuws/3729194/ruim-60-meter-stroomkabel-voor-nieuwe-ct-scanner-gestolen-bij-mst-oldenzaal",
+   "datum": "2026-12-17T18:02:26Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Vijf partijen, één coalitieakkoord: Almelo wil groeien naar 100.000 inwoners",
+   "link": "https://almelo1.nl/vijf-partijen-een-coalitieakkoord-almelo-wil-groeien-naar-100-000-inwoners/",
+   "datum": "2026-12-17T16:22:00Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "VVD Losser draagt Gerjan Teselink (43) voor als nieuwe wethouder",
+   "link": "https://www.1twente.nl/artikel/6483508/vvd-losser-draagt-gerjan-teselink-43-voor-als-nieuwe-wethouder",
+   "datum": "2026-12-17T15:34:00Z",
+   "bron": "1Twente",
+   "almelo": false
+  },
+  {
+   "titel": "Gemeenten bestuderen extra asielopgave: 'We worden voor het blok gezet'",
+   "link": "https://www.oost.nl/nieuws/3731588/gemeenten-bestuderen-extra-asielopgave-we-worden-voor-het-blok-gezet",
+   "datum": "2026-12-17T15:22:17Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Servus brengt jong en oud samen in sfeervol kerstconcert bij Hof 88",
+   "link": "https://almelo1.nl/servus-brengt-jong-en-oud-samen-in-sfeervol-kerstconcert-bij-hof-88/",
+   "datum": "2026-12-17T15:17:25Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "Burgemeester Korteland spreekt Almelose raad toe bij laatste vergadering van het jaar",
+   "link": "https://www.1twente.nl/artikel/6482830/burgemeester-korteland-spreekt-almelose-raad-toe-bij-laatste-vergadering-van-het-jaar",
+   "datum": "2026-12-17T14:58:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Almelo krijgt lagere asielopvangopgave: van 468 naar 299 plaatsen",
+   "link": "https://almelo1.nl/almelo-krijgt-lagere-asielopvangopgave-van-468-naar-299-plaatsen/",
+   "datum": "2026-12-17T14:13:00Z",
+   "bron": "Almelo1",
+   "almelo": true
+  },
+  {
+   "titel": "'De Vuurwerkhond' van Deventenaar Danny Westerweel wint Willem Wilminkprijs",
+   "link": "https://www.oost.nl/cultuur/3720388/de-vuurwerkhond-van-deventenaar-danny-westerweel-wint-willem-wilminkprijs",
+   "datum": "2026-12-17T11:00:16Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Vocale broederliefde: Almelose mannenkoren maken zich weer op voor gezamenlijk kerstconcert",
+   "link": "https://www.1twente.nl/artikel/6480436/de-almelose-mannenkoren-maken-zich-op-voor-kerstconcert-in-sint-georgiusbasiliek",
+   "datum": "2026-12-17T08:46:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "De maat is vol tijdens zwembaddebat Haaksbergen: TeamDAP zegt vertrouwen in college op",
+   "link": "https://www.1twente.nl/artikel/6481546/de-maat-is-vol-tijdens-zwembaddebat-haaksbergen-teamdap-zegt-vertrouwen-in-college-op",
+   "datum": "2026-12-17T00:33:00Z",
+   "bron": "1Twente",
+   "almelo": false
+  },
+  {
+   "titel": "Raadsgriffier Hans Scherpenzeel verruilt Almelo voor Enschede: aanstelling is rond",
+   "link": "https://www.1twente.nl/artikel/6481138/raadsgriffier-hans-scherpenzeel-verruilt-almelo-voor-enschede-aanstelling-is-rond",
+   "datum": "2026-12-16T19:54:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Zoutgeld vloeit terug naar Haaksbergen: miljoenen voor lokale initiatieven",
+   "link": "https://www.oost.nl/nieuws/3731375/zoutgeld-vloeit-terug-naar-haaksbergen-miljoenen-voor-lokale-initiatieven",
+   "datum": "2026-12-16T19:01:10Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Twentse gemeenteraden roeren zich in discussie over sluiting spoedpost",
+   "link": "https://www.oost.nl/nieuws/3731138/twentse-gemeenteraden-roeren-zich-in-discussie-over-sluiting-spoedpost",
+   "datum": "2026-12-16T18:05:41Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Twee aanhoudingen bij protest tegen azc in Losser",
+   "link": "https://www.oost.nl/nieuws/3731608/twee-aanhoudingen-bij-protest-tegen-azc-in-losser",
+   "datum": "2026-12-16T17:09:26Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Burgemeester Losser over azc-protest: 'Locatie wat ons betreft gepasseerd station'",
+   "link": "https://www.1twente.nl/artikel/6481021/burgemeester-losser-over-azc-protest-locatie-wat-ons-betreft-gepasseerd-station",
+   "datum": "2026-12-16T17:00:00Z",
+   "bron": "1Twente",
+   "almelo": false
+  },
+  {
+   "titel": "Azc-demonstratie in Losser, burgemeester neemt petitie in ontvangst",
+   "link": "https://www.oost.nl/nieuws/3731204/azc-demonstratie-in-losser-burgemeester-neemt-petitie-in-ontvangst",
+   "datum": "2026-12-16T15:45:12Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Almelose Anika mikt op studenten met muziek voor de avond én de kater erna: ‘Er zit een echte boodschap in’",
+   "link": "https://www.1twente.nl/artikel/6478345/almelose-an-ka-mikt-op-studenten-met-muziek-voor-de-avond-en-de-kater-erna-er-zit-een-echte-boodschap-in",
+   "datum": "2026-12-16T14:33:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "Van bedrijfsleven naar gemeentehuis: wethouder houdt het na half jaar voor gezien",
+   "link": "https://www.oost.nl/nieuws/3731416/van-bedrijfsleven-naar-gemeentehuis-wethouder-houdt-het-na-half-jaar-voor-gezien",
+   "datum": "2026-12-16T14:28:20Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Paardensport mogelijk geschrapt van Spelen: 'Einde droom vele jonge ruitertjes'",
+   "link": "https://www.oost.nl/nieuws/3731471/paardensport-mogelijk-geschrapt-van-spelen-einde-droom-vele-jonge-ruitertjes",
+   "datum": "2026-12-16T14:23:15Z",
+   "bron": "Oost",
+   "almelo": false
+  },
+  {
+   "titel": "Persoonsgegevens die gemeente Almelo leverde door datalek Kennispunt Twente op straat",
+   "link": "https://www.1twente.nl/artikel/6479797/persoonsgegevens-die-gemeente-almelo-leverde-door-datalek-kennispunt-twente-op-straat",
+   "datum": "2026-12-16T12:10:00Z",
+   "bron": "1Twente",
+   "almelo": true
+  },
+  {
+   "titel": "PRO Losser roept college en coalitie op: ‘Trek besluit AZC locatie Smuddeweg in’",
+   "link": "https://www.1twente.nl/artikel/6479323/pro-losser-roept-college-en-coalitie-op-trek-besluit-azc-locatie-smuddeweg-in",
+   "datum": "2026-12-16T12:06:00Z",
+   "bron": "1Twente",
+   "almelo": false
+  }
+ ],
+ "kamer": [],
+ "landelijk": [
+  {
+   "titel": "Podcast De Stemming: James Bond, Legoland en een krabbenmand",
+   "link": "https://nos.nl/l/2644555",
+   "datum": "2026-12-18T18:20:00Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Jetten over vertrek baggerbedrijf Boskalis: politiek heeft te lang te weinig gedaan",
+   "link": "https://nos.nl/l/2644528",
+   "datum": "2026-12-18T15:17:22Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Tweede Kamer stemt voor inkomensafhankelijke bijdrage voor hulp aan huis",
+   "link": "https://nos.nl/l/2644436",
+   "datum": "2026-12-17T23:55:29Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Eerste stikstofwet aangenomen door Tweede Kamer na debat van ruim 16 uur",
+   "link": "https://nos.nl/l/2644424",
+   "datum": "2026-12-17T21:43:51Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Premier Jetten: Europa moet met meer zelfvertrouwen het wereldtoneel op",
+   "link": "https://nos.nl/l/2644386",
+   "datum": "2026-12-17T17:32:21Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Lerarentekort daalt nauwelijks meer, nog altijd duizenden vacatures",
+   "link": "https://nos.nl/l/2644364",
+   "datum": "2026-12-17T14:25:49Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Kabinet wil af van m/v/x op nieuwe identiteitskaarten",
+   "link": "https://nos.nl/l/2644346",
+   "datum": "2026-12-17T12:27:10Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Speciale politieteams mogen nieuw luchtdrukwapen gebruiken bij jaarwisseling",
+   "link": "https://nos.nl/l/2644341",
+   "datum": "2026-12-17T11:58:10Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Kamer verdeeld over medische hulp aan Palestijnse jongen (6), CDA geeft de doorslag",
+   "link": "https://nos.nl/l/2644316",
+   "datum": "2026-12-17T09:07:02Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Groningen en Gelderland in beeld voor kleine kerncentrales in 2040",
+   "link": "https://nos.nl/l/2644299",
+   "datum": "2026-12-17T07:45:12Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Staatssecretaris Erkens wil verplichte elektrakeuring tegen stalbranden",
+   "link": "https://nos.nl/l/2644290",
+   "datum": "2026-12-17T05:30:15Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Van Weel haalt uit naar president Sierra Leone: 'Influencer is gelegenheidsexcuus'",
+   "link": "https://nos.nl/l/2644280",
+   "datum": "2026-12-16T22:42:04Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Kabinet brengt Belastingtelefoon met tegenzin onder bij clouddienst VS",
+   "link": "https://nos.nl/l/2644267",
+   "datum": "2026-12-16T21:12:19Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Yesilgöz over Russische verwijten: 'Wij zijn geen makke lammetjes'",
+   "link": "https://nos.nl/l/2644232",
+   "datum": "2026-12-16T19:06:51Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "16/12 in Nieuwsuur: De jacht op Bolle Jos • Verzekering dekt vuurwerkschade niet",
+   "link": "https://nos.nl/l/2644224",
+   "datum": "2026-12-16T18:04:15Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Omroep ON per 1 januari van de buis, volgens minister niet vanwege programma's",
+   "link": "https://nos.nl/l/2644172",
+   "datum": "2026-12-16T13:20:55Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Nederland krijgt 720 miljoen euro uit Europees Klimaatfonds voor energiebesparing",
+   "link": "https://nos.nl/l/2644171",
+   "datum": "2026-12-16T13:18:49Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Micky Adriaansens nipt als VVD-lijsttrekker voor Eerste Kamer gekozen",
+   "link": "https://nos.nl/l/2644161",
+   "datum": "2026-12-16T12:25:35Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Aantal opvangplekken voor asielzoekers per gemeente bekend",
+   "link": "https://nos.nl/l/2644155",
+   "datum": "2026-12-16T12:00:02Z",
+   "bron": "NOS"
+  },
+  {
+   "titel": "Omroep Ongehoord Nederland definitief uit publieke bestel gezet",
+   "link": "https://nos.nl/l/2644119",
+   "datum": "2026-12-16T08:15:57Z",
+   "bron": "NOS"
+  }
+ ],
+ "eerstekamer": []
+}

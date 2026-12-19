@@ -1,0 +1,926 @@
+{
+ "opgehaald": "2026-12-19T15:28Z",
+ "moties": [
+  {
+   "id": "a90e7689-b110-4448-a08b-49a24555b277",
+   "datum": "2026-11-04",
+   "titel": "PVV - Verbetering verkeersveiligheid rotonde Aalderinkssingel–Thorbeckelaan",
+   "indieners": [
+    "PVV"
+   ],
+   "medeindieners": [
+    "LAS"
+   ],
+   "status": "Aangenomen",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/a90e7689-b110-4448-a08b-49a24555b277"
+  },
+  {
+   "id": "553ca945-a42e-4255-a18f-530dbdff3672",
+   "datum": "2026-12-15",
+   "titel": "FVD - Eigen stad, eerste kans: voorrang voor woningzoekenden met binding aan Almelo",
+   "indieners": [
+    "Forum voor Democratie"
+   ],
+   "medeindieners": [
+    "PVV",
+    "Partij Vrij Almelo"
+   ],
+   "status": "Verworpen",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/553ca945-a42e-4255-a18f-530dbdff3672"
+  },
+  {
+   "id": "480b007f-1799-4569-baed-38936e400ad9",
+   "datum": "2026-10-06",
+   "titel": "Geen onnodige boetes voor evenemenentbouwers",
+   "indieners": [
+    "VVD"
+   ],
+   "medeindieners": [
+    "Democraten.Nu",
+    "Almelo Centraal",
+    "PVV"
+   ],
+   "status": "Aangenomen",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/480b007f-1799-4569-baed-38936e400ad9"
+  },
+  {
+   "id": "74adc348-5d9d-4fc3-95f3-e8a3032881ab",
+   "datum": "2025-09-30",
+   "titel": "Meldpunt Onveilige Plekken in de Openbare Ruimte",
+   "indieners": [
+    "CDA",
+    "D66",
+    "LAS",
+    "VVD",
+    "ChristenUnie",
+    "PvdA",
+    "PVV",
+    "Almelo Centraal",
+    "Leefbaar Almelo",
+    "Lijst Middelkamp",
+    "Partij Vrij Almelo"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/74adc348-5d9d-4fc3-95f3-e8a3032881ab"
+  },
+  {
+   "id": "a90a88ef-351c-4c51-af31-57d3b61e275d",
+   "datum": "2024-07-12",
+   "titel": "M1 - LAS, GL - Bosk Almelo",
+   "indieners": [
+    "Groenlinks",
+    "LAS",
+    "Leefbaar Almelo",
+    "CDA",
+    "Fractie Gelici",
+    "D66",
+    "PVV",
+    "Lijst Middelkamp",
+    "ChristenUnie",
+    "Democraten.Nu"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/a90a88ef-351c-4c51-af31-57d3b61e275d"
+  },
+  {
+   "id": "52764b77-aed7-4ac0-98fb-3676bbc7ec4c",
+   "datum": "2024-07-12",
+   "titel": "M25 - VVD - Noodzaak communicatiestrategie wijzigingen sociaal domein",
+   "indieners": [
+    "VVD",
+    "CDA",
+    "D.nu",
+    "PVV",
+    "D66",
+    "LAS",
+    "Fractie Gelici",
+    "Fractie Middelkamp"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/52764b77-aed7-4ac0-98fb-3676bbc7ec4c"
+  },
+  {
+   "id": "f0a2bf83-289c-4765-82ce-38416e974220",
+   "datum": "2024-07-12",
+   "titel": "M8 - GL - Papiervoorziening appartementen binnenstad",
+   "indieners": [
+    "Groenlinks",
+    "CDA",
+    "LAS",
+    "PVV",
+    "Leefbaar Almelo",
+    "Fractie Middelkamp",
+    "PvdA"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/f0a2bf83-289c-4765-82ce-38416e974220"
+  },
+  {
+   "id": "91984287-76d2-4c1b-873b-927ce4241147",
+   "datum": "2024-07-12",
+   "titel": "M2 - LAS Motie - Zonder geld geen Gemeente",
+   "indieners": [
+    "LAS",
+    "VVD",
+    "Leefbaar Almelo",
+    "PVV",
+    "Groenlinks",
+    "Fractie Gelici",
+    "CU",
+    "D66",
+    "Fractie Middelkamp",
+    "D.nu"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/91984287-76d2-4c1b-873b-927ce4241147"
+  },
+  {
+   "id": "9fcaabe7-cc82-4394-9f4b-e02e5ffd7f8a",
+   "datum": "2024-06-18",
+   "titel": "LAS PVV VVD D66 FM gewijzigde motie - verkeerssituatie Hospitaalweg",
+   "indieners": [
+    "LAS",
+    "PVV",
+    "VVD",
+    "D66",
+    "Fractie Middelkamp"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/9fcaabe7-cc82-4394-9f4b-e02e5ffd7f8a"
+  },
+  {
+   "id": "9d8431ce-562f-423c-8bff-bea2255d7190",
+   "datum": "2023-09-26",
+   "titel": "M5 LAS D66 Cete FVD PVV D.nu VVD GL LA AC PVDA - Motie vreemd Verruiming openingstijden winkels in levensmiddelen op zondag",
+   "indieners": [
+    "LAS",
+    "D66",
+    "Lijst Çete",
+    "Forum voor Democratie",
+    "PVV",
+    "D.nu",
+    "VVD",
+    "Groenlinks",
+    "Leefbaar Almelo",
+    "Almelo Centraal",
+    "PvdA"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/9d8431ce-562f-423c-8bff-bea2255d7190"
+  },
+  {
+   "id": "41d464fd-8b59-4d6e-b763-96394e7aa1bb",
+   "datum": "2023-07-13",
+   "titel": "M3 PVV - Geen geld geen Zwitsers Perspectiefnota 2024-2027 (Aangenomen)",
+   "indieners": [
+    "PVV"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/41d464fd-8b59-4d6e-b763-96394e7aa1bb"
+  },
+  {
+   "id": "e26fd388-392e-4811-9310-6eb801cb1c7b",
+   "datum": "2023-02-24",
+   "titel": "M1 PVV D.Nu - Motie Theaterhotel WOB-WOO",
+   "indieners": [
+    "D.nu",
+    "PVV"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/e26fd388-392e-4811-9310-6eb801cb1c7b"
+  },
+  {
+   "id": "ae618ab3-dc6c-42e5-a714-e6dab2ca2dbc",
+   "datum": "2022-11-30",
+   "titel": "M1 VVD PVV - Motie onschuldpresumptie in beleidsregels APV",
+   "indieners": [
+    "VVD",
+    "PVV"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/ae618ab3-dc6c-42e5-a714-e6dab2ca2dbc"
+  },
+  {
+   "id": "b5dad6d2-f4d4-45e3-81a2-0f855f825ef0",
+   "datum": "2022-11-14",
+   "titel": "M13 PVV VVD LAS CDA D66 D.Nu FvD - Samenwerking 1Twente in 2023",
+   "indieners": [
+    "PVV",
+    "VVD",
+    "LAS",
+    "CDA",
+    "D66",
+    "D.nu",
+    "Forum voor Democratie"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/b5dad6d2-f4d4-45e3-81a2-0f855f825ef0"
+  },
+  {
+   "id": "9cc7ea0d-3a93-4f07-9528-06d4aed8bbe0",
+   "datum": "2022-11-04",
+   "titel": "VVD CDA LAS D66 PVV D.Nu - Motie Kadernota XL Businesspark 2",
+   "indieners": [
+    "VVD",
+    "CDA",
+    "LAS",
+    "D66",
+    "PVV",
+    "D.nu"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/9cc7ea0d-3a93-4f07-9528-06d4aed8bbe0"
+  },
+  {
+   "id": "893a92be-222d-4c76-b432-5736d1f5fa5e",
+   "datum": "2022-09-27",
+   "titel": "Meldpunt energiearmoede heropenen",
+   "indieners": [
+    "D.nu",
+    "LAS",
+    "PvdA",
+    "PVV"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/893a92be-222d-4c76-b432-5736d1f5fa5e"
+  },
+  {
+   "id": "d398c24d-dbc9-467d-bc2e-7680a73434bf",
+   "datum": "2021-11-11",
+   "titel": "Meldpunt energiearmoede",
+   "indieners": [
+    "PVV"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/d398c24d-dbc9-467d-bc2e-7680a73434bf"
+  },
+  {
+   "id": "73afe15c-fc58-471a-a86f-3ba63f7b1a1e",
+   "datum": "2021-06-23",
+   "titel": "Motie 2a PVV D.Nu - Hoofdstuk Juridisch in begrotingen en verantwoordingen",
+   "indieners": [
+    "D.nu",
+    "PVV"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/73afe15c-fc58-471a-a86f-3ba63f7b1a1e"
+  },
+  {
+   "id": "25273829-adae-45d7-96fd-5adb48bd0b64",
+   "datum": "2021-04-13",
+   "titel": "Motie VVD CDA LAS CU D66 Weinreder D.Nu PVV LA PvdA PVA LC - Precariobelasting terrassen en reclameuitingen",
+   "indieners": [
+    "VVD",
+    "CDA",
+    "LAS",
+    "CU",
+    "D66",
+    "Weinreder",
+    "D.nu",
+    "PVV",
+    "Leefbaar Almelo",
+    "PvdA",
+    "Partij Vrij Almelo",
+    "Lijst Çete"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/25273829-adae-45d7-96fd-5adb48bd0b64"
+  },
+  {
+   "id": "ddd7ea96-d6a1-4fe4-94f5-52528d44aae0",
+   "datum": "2020-11-12",
+   "titel": "(14A) M VVD D.Nu PvA PVV LAS CDA - Nascheiden afval",
+   "indieners": [
+    "VVD",
+    "D.nu",
+    "Partij Vrij Almelo",
+    "PVV",
+    "LAS",
+    "CDA"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/ddd7ea96-d6a1-4fe4-94f5-52528d44aae0"
+  },
+  {
+   "id": "3bbc4eed-2673-4313-8892-2d691a465143",
+   "datum": "2020-06-30",
+   "titel": "Huurverhoging ongepast",
+   "indieners": [
+    "PVV"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/3bbc4eed-2673-4313-8892-2d691a465143"
+  },
+  {
+   "id": "d6c9f1a7-bc1b-4049-a2a6-689c6114f016",
+   "datum": "2020-06-30",
+   "titel": "M19a PVV LA - Zorggeld is voor de zorg. En daarmee basta",
+   "indieners": [
+    "Leefbaar Almelo",
+    "PVV"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/d6c9f1a7-bc1b-4049-a2a6-689c6114f016"
+  },
+  {
+   "id": "b6589099-823e-442c-9335-6c6c3a5dce8d",
+   "datum": "2020-06-30",
+   "titel": "M18 PVV LA - Kernenergie op de agenda",
+   "indieners": [
+    "Leefbaar Almelo",
+    "PVV"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/b6589099-823e-442c-9335-6c6c3a5dce8d"
+  },
+  {
+   "id": "107a2156-53c3-4ff2-a60b-4825e16ac817",
+   "datum": "2020-06-16",
+   "titel": "Motie 3 - CDA LAS CU VVD PVV FvR D.Nu - Jaarrekening Gemeenschappelijke Regeling Regio Twente",
+   "indieners": [
+    "CDA",
+    "LAS",
+    "CU",
+    "VVD",
+    "PVV",
+    "Forum voor Rechts",
+    "D.nu"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/107a2156-53c3-4ff2-a60b-4825e16ac817"
+  },
+  {
+   "id": "b6ee1b09-fc12-4d4c-924b-d322510cd7e3",
+   "datum": "2020-01-28",
+   "titel": "Stedenband Almelo-Ejmiatsin",
+   "indieners": [
+    "CU",
+    "CDA",
+    "D.nu",
+    "Forum voor Rechts",
+    "LAS",
+    "Leefbaar Almelo",
+    "Partij Vrij Almelo",
+    "PvdA",
+    "PVV",
+    "SP"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/b6ee1b09-fc12-4d4c-924b-d322510cd7e3"
+  },
+  {
+   "id": "a7d19e25-e3ee-4b01-960a-6b86911a962f",
+   "datum": "2019-11-07",
+   "titel": "Behoud gevel Ten Cate en textielverleden",
+   "indieners": [
+    "D66",
+    "Lijst Çete",
+    "D.nu",
+    "VVD",
+    "PVV",
+    "CU",
+    "Partij Vrij Almelo",
+    "Groenlinks",
+    "Leefbaar Almelo"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/a7d19e25-e3ee-4b01-960a-6b86911a962f"
+  },
+  {
+   "id": "14019b78-57bd-4825-8234-a1fc4a8a7de8",
+   "datum": "2019-11-07",
+   "titel": "Subsidie bibliotheek voor kerntaken niet voor bijzaken",
+   "indieners": [
+    "VVD",
+    "D.nu",
+    "PVV",
+    "Partij Vrij Almelo"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/14019b78-57bd-4825-8234-a1fc4a8a7de8"
+  },
+  {
+   "id": "21b6c927-4343-42be-90e4-c0e5b2964fb3",
+   "datum": "2019-11-07",
+   "titel": "Kindpakket tot 18 en meedoen-pakket 18 t/m 20 jaar",
+   "indieners": [
+    "D66",
+    "SP",
+    "PvdA",
+    "PVV",
+    "Groenlinks"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/21b6c927-4343-42be-90e4-c0e5b2964fb3"
+  },
+  {
+   "id": "711ab149-5d4d-495e-9cc9-7f08fc23abd9",
+   "datum": "2019-06-27",
+   "titel": "Eigen verantwoordelijkheid meer centraal en herbeoordeling van de verstrekking(en) of voorziening(en) Jeugdhulp en Wmo",
+   "indieners": [
+    "CDA",
+    "Leefbaar Almelo",
+    "VVD",
+    "Weinreder",
+    "D66",
+    "D.nu",
+    "PVV",
+    "CU"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/711ab149-5d4d-495e-9cc9-7f08fc23abd9"
+  },
+  {
+   "id": "08962d8a-4232-49a8-b0b4-82fa6853f63f",
+   "datum": "2018-06-19",
+   "titel": "Duidelijke afspraken bestemmingsreserves/evaluatie actualisatie",
+   "indieners": [
+    "CDA",
+    "CU",
+    "D66",
+    "D.nu",
+    "LAS",
+    "PVV",
+    "VVD"
+   ],
+   "medeindieners": [],
+   "status": "Afgehandeld zie bijlage",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/08962d8a-4232-49a8-b0b4-82fa6853f63f"
+  }
+ ],
+ "amendementen": [],
+ "vragen": [
+  {
+   "id": "ebc1525e-72b3-4ce3-8c53-bbbfea4c9a44",
+   "datum": "2026-11-25",
+   "titel": "Verblijf van asielzoekers buiten het AZC, registratie, toezicht en naleving van opvangafspraken",
+   "kop": "Verblijf van asielzoekers buiten het AZC, registratie, toezicht en naleving van opvangafspraken",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2026-12-16",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/ebc1525e-72b3-4ce3-8c53-bbbfea4c9a44",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/fec1a437-5897-4eaf-8d15-c0ae3c3f524f",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/445e04ae-a7af-4c49-83ad-1f247a1a0ecd"
+  },
+  {
+   "id": "a6e41562-de6b-43d1-ab5c-aa3fe3fa9f8f",
+   "datum": "2025-09-19",
+   "titel": "Zonnepanelen snelweg A35",
+   "kop": "Zonnepanelen snelweg A35",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2025-10-16",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/a6e41562-de6b-43d1-ab5c-aa3fe3fa9f8f",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/82159bcd-533c-40ce-a7bb-008dcfcbbd52",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/1b1f90cb-5503-455c-9671-96d0eb398f1f"
+  },
+  {
+   "id": "93fd51e1-c43d-4ec0-88fc-f4b08e976595",
+   "datum": "2025-09-11",
+   "titel": "Veiligheid centrum",
+   "kop": "Veiligheid centrum",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2025-11-26",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/93fd51e1-c43d-4ec0-88fc-f4b08e976595",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/cdc56491-ca9f-4ffe-a066-2d577a89ffe4",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/6fc61165-abd0-4a8f-bade-4d83abfef330"
+  },
+  {
+   "id": "4b453d01-0fee-491d-a43e-643d9ed32571",
+   "datum": "2025-05-08",
+   "titel": "Veiligheid centraal station",
+   "kop": "Veiligheid centraal station",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2025-06-04",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/4b453d01-0fee-491d-a43e-643d9ed32571",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/d598ca7d-77e5-4b88-bf0e-588f231ffda1",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/bb9619cb-9a58-46de-9805-01f03cd3a12d"
+  },
+  {
+   "id": "ba86a536-2769-4456-ad75-b27f37518f31",
+   "datum": "2023-11-29",
+   "titel": "Schriftelijke vragen inzet dienstauto",
+   "kop": "Inzet dienstauto",
+   "fracties": [
+    "Fractie PVV",
+    "Fractie Democraten.nu"
+   ],
+   "beantwoord": "2023-12-21",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/ba86a536-2769-4456-ad75-b27f37518f31",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/42b3d1f2-b250-499b-be86-241328045423",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/a9d62ea5-d9a3-4ea7-8483-ac72a6017e7a"
+  },
+  {
+   "id": "5de6b379-e9db-46ec-b187-7bb4808b6c8d",
+   "datum": "2022-12-01",
+   "titel": "Buddy app",
+   "kop": "Buddy app",
+   "fracties": [
+    "Fractie PVV",
+    "Fractie SP"
+   ],
+   "beantwoord": "2023-01-25",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/5de6b379-e9db-46ec-b187-7bb4808b6c8d",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/52f4a3da-6355-44b8-a778-c833c3d362e2",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/409a22dd-9adf-469a-877e-c505c813cacb"
+  },
+  {
+   "id": "173b14cf-e675-44ab-8864-99e36b320deb",
+   "datum": "2022-08-18",
+   "titel": "Schriftelijke vragen PVV vragen over COA-opvang in Theaterhotel 20220818",
+   "kop": "COA-opvang in Theaterhotel",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2022-09-07",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/173b14cf-e675-44ab-8864-99e36b320deb",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/ff2f2959-c341-4d12-ad90-dd89b95f120a",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/7b9a22c0-f0ca-413b-8939-7a23e1774387"
+  },
+  {
+   "id": "72182060-dfec-4a0c-ace3-13f30dab2431",
+   "datum": "2022-08-16",
+   "titel": "Kamerverhuur arbeidsmigranten",
+   "kop": "Kamerverhuur arbeidsmigranten",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2022-09-07",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/72182060-dfec-4a0c-ace3-13f30dab2431",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/4ba5f783-1579-46b5-b3ec-8d51ee546546",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/a5d4c5f6-5b99-413c-9523-beae15e7aed1"
+  },
+  {
+   "id": "c8b71b6c-643c-4496-9d47-f17e91258ec0",
+   "datum": "2021-07-01",
+   "titel": "Huisvesting statushouders",
+   "kop": "Huisvesting statushouders",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2021-09-01",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/c8b71b6c-643c-4496-9d47-f17e91258ec0",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/e4343cb2-fc42-4396-828d-d72aa94dab8f",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/8a09a659-d3f5-42ee-bee1-12fbc8d4a9cd"
+  },
+  {
+   "id": "5f57c2a8-cca5-4f64-a99b-5af576a42f5b",
+   "datum": "2021-04-01",
+   "titel": "Deelscooters",
+   "kop": "Deelscooters",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2021-04-29",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/5f57c2a8-cca5-4f64-a99b-5af576a42f5b",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/6f7af4e9-3e9a-4fad-9336-b92897203671",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/67f70ee3-a37d-4a9d-a13d-91058fcc9570"
+  },
+  {
+   "id": "0f94b368-0911-4ad4-8c8b-c1e38af499e8",
+   "datum": "2021-01-17",
+   "titel": "IKZ eindrapport (dec 20) verwevenheid zorg en criminaliteit",
+   "kop": "IKZ eindrapport (dec 20) verwevenheid zorg en criminaliteit",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2021-02-03",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/0f94b368-0911-4ad4-8c8b-c1e38af499e8",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/baa52157-721b-4439-a51b-c22a6f983d4b",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/1e703996-b5e3-4286-914b-98410f67521b"
+  },
+  {
+   "id": "715fd81d-f0f7-4632-8546-71eaec403adc",
+   "datum": "2020-12-03",
+   "titel": "Adviesrecht Bewindvoering",
+   "kop": "Adviesrecht Bewindvoering",
+   "fracties": [
+    "Fractie PVV",
+    "Fractie CDA",
+    "Fractie VVD"
+   ],
+   "beantwoord": "2021-01-27",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/715fd81d-f0f7-4632-8546-71eaec403adc",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/a93f68d8-0988-4dd0-9dc3-d0f5282af516",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/1ba39102-f5dc-47a6-a271-d7143a761b10"
+  },
+  {
+   "id": "a2cd200d-ec62-4283-87e9-5e4980b79458",
+   "datum": "2020-07-29",
+   "titel": "Indiëterrein",
+   "kop": "Indiëterrein",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2020-08-25",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/a2cd200d-ec62-4283-87e9-5e4980b79458",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/2c586340-3355-45d8-a6a8-e4a18a96cd4f",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/2efed2bd-5983-47bf-91eb-681cb58c5770"
+  },
+  {
+   "id": "99f6a24a-b2ab-4894-af6f-4ec063390bb3",
+   "datum": "2020-07-24",
+   "titel": "Vragen Belana",
+   "kop": "Belana",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2020-09-15",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/99f6a24a-b2ab-4894-af6f-4ec063390bb3",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/91de86a0-caea-4457-8f07-314476ef3a0d",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/3dc54233-00ca-455c-a1e9-d3242ce7c35e"
+  },
+  {
+   "id": "ee47f274-d521-49ec-8d96-3272678255b7",
+   "datum": "2020-06-15",
+   "titel": "Welstandsnota en reclamebeleid",
+   "kop": "Welstandsnota en reclamebeleid",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2020-09-08",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/ee47f274-d521-49ec-8d96-3272678255b7",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/5cf15c6e-2869-4737-88e9-a1e163426f3a",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/e3c481c2-6abc-4b16-bec7-359e4e749a79"
+  },
+  {
+   "id": "b4cc3284-ba85-4c59-b9b2-3ed9d7f580d4",
+   "datum": "2020-04-15",
+   "titel": "Handhaving",
+   "kop": "Handhaving",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2020-05-12",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/b4cc3284-ba85-4c59-b9b2-3ed9d7f580d4",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/3e93797f-d7b6-446b-ac17-3b3334656db3",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/e6549f89-5242-4b5f-b3cc-d41b48ab4cfc"
+  },
+  {
+   "id": "f786295f-7455-44e5-897d-c0c3390975f3",
+   "datum": "2020-03-10",
+   "titel": "RHV Zorg",
+   "kop": "RHV Zorg",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2020-04-28",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/f786295f-7455-44e5-897d-c0c3390975f3",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/9991fa29-4ead-479b-a4bb-3ed17c0b9702",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/1c25e0bf-f76f-4995-a173-0ea6d7fc5497"
+  },
+  {
+   "id": "01660513-c3af-437f-ac1b-54e3bb729d12",
+   "datum": "2019-10-27",
+   "titel": "Islam in Almelo",
+   "kop": "Islam in Almelo",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2019-12-10",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/01660513-c3af-437f-ac1b-54e3bb729d12",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/461d0366-cc8f-49c1-93c6-03410072f46d",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/d3553303-7149-4dab-ab80-9b134c81c374"
+  },
+  {
+   "id": "7df5cce5-2f0b-420c-9228-b57ce24e9293",
+   "datum": "2019-06-18",
+   "titel": "Opnieuw in opspraak gekomen zorgondernemer",
+   "kop": "Opnieuw in opspraak gekomen zorgondernemer",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2019-07-16",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/7df5cce5-2f0b-420c-9228-b57ce24e9293",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/590b8ab9-a904-46c6-a008-bcb62f894d0f",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/a279c733-d689-494b-be8e-5b61a3b607de"
+  },
+  {
+   "id": "16622e50-cf6a-414d-b518-f9ed2b123c3d",
+   "datum": "2019-04-19",
+   "titel": "Xentari",
+   "kop": "Xentari",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2019-06-11",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/16622e50-cf6a-414d-b518-f9ed2b123c3d",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/4408bf68-769e-4c59-a1ec-9c4818f48777",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/b112b4e7-ce52-4baa-abb5-42fee9d124ff"
+  },
+  {
+   "id": "45bc51f6-f872-4c33-b894-e32416e964b1",
+   "datum": "2019-04-03",
+   "titel": "Victorie HV 3",
+   "kop": "Victorie HV 3",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2019-04-24",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/45bc51f6-f872-4c33-b894-e32416e964b1",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/16897d40-99e2-4099-84d3-14da874782d7",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/a3b7423c-ccf7-4129-aeb6-7d03be2b7f33"
+  },
+  {
+   "id": "b460dbc9-61cc-4aeb-8f23-888467036574",
+   "datum": "2019-03-08",
+   "titel": "Turkse Fraudeur",
+   "kop": "Turkse Fraudeur",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2019-04-24",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/b460dbc9-61cc-4aeb-8f23-888467036574",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/55c91da3-4734-432f-9b1d-5f25691e113c",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/c0a20f04-8506-49b7-aeb1-840cb6724668"
+  },
+  {
+   "id": "f52e3c2a-3934-4845-b696-fc7f1f480f55",
+   "datum": "2019-01-03",
+   "titel": "Victorie HV",
+   "kop": "Victorie HV",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2019-01-22",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/f52e3c2a-3934-4845-b696-fc7f1f480f55",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/7ce08769-e53b-4d7c-b89c-016fedac3960",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/6311ff21-1873-47ce-a284-fe4ae15270ba"
+  },
+  {
+   "id": "aabe8833-a706-424a-ada2-4e9ade6ad141",
+   "datum": "2018-10-16",
+   "titel": "Herontwikkeling De Hofkamp",
+   "kop": "Herontwikkeling De Hofkamp",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2018-11-06",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/aabe8833-a706-424a-ada2-4e9ade6ad141",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/37331fca-1b1c-487a-848b-1d4dbe87c019",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/131d5fa4-2406-4e76-858d-07b2faf273eb"
+  },
+  {
+   "id": "6f605a3b-75fc-461a-9b56-ea17bc9bf300",
+   "datum": "2018-09-05",
+   "titel": "Poolse Grote Vakantie",
+   "kop": "Poolse Grote Vakantie",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2018-10-17",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/6f605a3b-75fc-461a-9b56-ea17bc9bf300",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/bfeffe8f-2ad0-4e17-8a0e-7a05cd59c8e8",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/b6d9038d-74bd-4a82-8c0d-5ddb57d7ea59"
+  },
+  {
+   "id": "922bc47a-0632-4dbe-96a3-3dafcc562c34",
+   "datum": "2018-09-05",
+   "titel": "Invallen Nieuwstraatkwartier",
+   "kop": "Invallen Nieuwstraatkwartier",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2018-10-04",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/922bc47a-0632-4dbe-96a3-3dafcc562c34",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/86b1014a-babe-4df2-8163-c24b07b69b3f",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/39d9339a-e7c8-4743-9767-cbfdc01c428f"
+  },
+  {
+   "id": "9bf5374a-6f05-4b7a-ae0c-d4cdb8a28e6e",
+   "datum": "2018-08-30",
+   "titel": "Victorie HV",
+   "kop": "Victorie HV",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2018-10-04",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/9bf5374a-6f05-4b7a-ae0c-d4cdb8a28e6e",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/7ccf8410-3757-4b44-9b9d-092f8b79d0e0",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/3ff58d4c-1edd-4ca8-b81c-1a7482f1a55c"
+  },
+  {
+   "id": "163f3c67-ca31-4957-8e0f-b90e1ff05f04",
+   "datum": "2018-08-26",
+   "titel": "Schriftelijke vragen PVV inz voorangsregeling huurwoningen",
+   "kop": "Voorangsregeling huurwoningen",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2018-09-18",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/163f3c67-ca31-4957-8e0f-b90e1ff05f04",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/d5f53baf-657a-48fb-b41b-058691602faf",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/52ae1e29-8192-4490-8888-e6b4b5bda36d"
+  },
+  {
+   "id": "b9bb74f6-5fad-4382-b10c-758326ef3145",
+   "datum": "2018-08-26",
+   "titel": "Schriftelijke vragen PVV inz fietsdiefstallen",
+   "kop": "Fietsdiefstallen",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2018-10-04",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/b9bb74f6-5fad-4382-b10c-758326ef3145",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/08755791-07ea-4ca5-b16e-92f1b1ab3088",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/ee69fda7-258b-46b7-9a79-15e8693de29f"
+  },
+  {
+   "id": "ebfb1008-031c-459e-ab0e-6b43746ad31c",
+   "datum": "2018-08-26",
+   "titel": "Schriftelijke vragen PVV inz Turkse Weekendscholen",
+   "kop": "Turkse Weekendscholen",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2018-09-18",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/ebfb1008-031c-459e-ab0e-6b43746ad31c",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/9cfc84a7-76a7-4657-8786-37fff94b9479",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/b2a08212-bf21-4b1f-a153-291729357a5e"
+  },
+  {
+   "id": "11f05366-14de-4b9f-ae62-d89552b59e96",
+   "datum": "2018-07-05",
+   "titel": "schriftelijke vragen PVV inzake Anahid - winst thuiszorgorganisatie",
+   "kop": "Anahid - winst thuiszorgorganisatie",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2018-07-24",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/11f05366-14de-4b9f-ae62-d89552b59e96",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/2921e062-a126-4589-b524-e639cdf01eb1",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/74cb594f-8d74-44cf-a16d-37627dcf0446"
+  },
+  {
+   "id": "9a3bcc60-268d-49ad-8d82-d2f616593f5e",
+   "datum": "2018-04-29",
+   "titel": "PVV vragen Moskee Almelo",
+   "kop": "Moskee Almelo",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2018-05-22",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/9a3bcc60-268d-49ad-8d82-d2f616593f5e",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/c3096db2-c480-47a0-9138-c6131d8553da",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/4dc278ed-1161-456e-905b-85cfac3fed78"
+  },
+  {
+   "id": "c72e3a40-5813-41bc-a8ac-4e57edf30877",
+   "datum": "2018-04-13",
+   "titel": "Fractie PVV - Vragen staat wegen n.a.v. vorst",
+   "kop": "Staat wegen n.a.v. vorst",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2018-05-29",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/c72e3a40-5813-41bc-a8ac-4e57edf30877",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/b9e61635-4443-45a0-884c-ff1823a9675f",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/b1d4786d-0301-47de-beec-19f341dc49ce"
+  },
+  {
+   "id": "398688a7-184a-4b24-8bba-a7fc7d8785d3",
+   "datum": "2018-04-12",
+   "titel": "Fractie PVV - Vragen exploitatiekosten stadhuis",
+   "kop": "Exploitatiekosten stadhuis",
+   "fracties": [
+    "Fractie PVV"
+   ],
+   "beantwoord": "2018-06-05",
+   "link": "https://almelo.bestuurlijkeinformatie.nl/Reports/Item/398688a7-184a-4b24-8bba-a7fc7d8785d3",
+   "vraag_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/b501266e-77ad-47ea-b1aa-d9b658d53722",
+   "antwoord_pdf": "https://almelo.bestuurlijkeinformatie.nl/Document/View/8825a974-8694-4f8b-a9ac-acc74330a95c"
+  }
+ ]
+}
