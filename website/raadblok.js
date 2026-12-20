@@ -14,6 +14,7 @@
   var IBABS = "https://raw.githubusercontent.com/Rijkenk/pvv-almelo-app/nieuws-data/ibabs.json";
   var PVVDATA = "https://raw.githubusercontent.com/Rijkenk/pvv-almelo-app/nieuws-data/pvv.json";
   var SITE = "https://raw.githubusercontent.com/Rijkenk/pvv-almelo-app/main/website.json";
+  var MEDIA = "https://raw.githubusercontent.com/Rijkenk/pvv-almelo-app/nieuws-data/media.json";
   var KALENDER = "https://almelo.bestuurlijkeinformatie.nl/Calendar";
   var MOTIES = "/almelo/index.php/nieuws/moties-en-amendementen";
   var MAANDEN = ["jan", "feb", "mrt", "apr", "mei", "jun", "jul", "aug", "sep", "okt", "nov", "dec"];
@@ -506,7 +507,69 @@
     }).catch(function () {});
   }
 
+  // ---------- Pagina In de media: nieuwsberichten over PVV Almelo (media.json, elk uur uit lokale omroepen) ----------
+  // Komt vanzelf bovenaan /nieuws/in-de-media, of in een <div class="pvv-media"></div> op een andere pagina.
+  var MEDIA_EERST = 10;
+  function mediaPagina() {
+    var box = document.querySelector(".pvv-media");
+    if (!box) {
+      if (!/\/in-de-media(-\d+)?\/?$/.test(location.pathname)) return;
+      if (/[?&](limitstart|start)=[1-9]/.test(location.search)) return;
+      box = el("div", "pvv-media");
+      var msg = document.getElementById("system-message-container");
+      var main = document.getElementById("tm-main") || document.querySelector("main");
+      if (msg && msg.parentNode) msg.parentNode.insertBefore(box, msg.nextSibling);
+      else if (main) main.insertBefore(box, main.firstChild);
+      else return;
+    }
+    if (box.getAttribute("data-auto") || !window.fetch) return;
+    box.setAttribute("data-auto", "1");
+    haal(MEDIA).then(function (data) {
+      var items = (data.items || []).filter(function (x) { return veiligeLink(x.link) && x.titel; });
+      if (!items.length) return;
+      if (!document.getElementById("pvv-rb-css")) {
+        var s = document.createElement("style"); s.id = "pvv-rb-css"; s.textContent = CSS; document.head.appendChild(s);
+      }
+      // Joomla-melding "Deze categorie bevat geen artikelen" is dan overbodig
+      Array.prototype.forEach.call(document.querySelectorAll("#tm-main p, main p"), function (p) {
+        if (/bevat geen artikelen/i.test(p.textContent)) p.style.display = "none";
+      });
+      box.className = "pvv-media pvv-rb nieuws";
+      var k = el("div", "rb-kaart"), kop = el("div", "rb-kop"), body = el("div", "rb-body");
+      kop.appendChild(el("div", "rb-kicker", "PVV Almelo in het nieuws"));
+      kop.appendChild(el("div", "rb-titel", "In de media"));
+      k.appendChild(kop);
+      items.forEach(function (x, i) {
+        var d = x.datum ? new Date(x.datum) : null;
+        if (d && isNaN(d)) d = null;
+        var a = el("a", "rb-item"); a.href = x.link; a.target = "_blank"; a.rel = "noopener";
+        if (i >= MEDIA_EERST) a.style.display = "none";
+        var dat = el("div", "rb-dat");
+        if (d) { dat.appendChild(el("b", null, String(d.getDate()))); dat.appendChild(el("small", null, MAANDEN[d.getMonth()])); }
+        a.appendChild(dat);
+        var t = el("div");
+        t.appendChild(el("div", "rb-it", x.titel));
+        t.appendChild(el("div", "rb-id", (x.bron || "") + (d ? " · " + d.getDate() + " " + MAANDEN_LANG[d.getMonth()] + " " + d.getFullYear() : "") + " · lees het artikel ›"));
+        a.appendChild(t);
+        body.appendChild(a);
+      });
+      if (items.length > MEDIA_EERST) {
+        var meer = el("a", "rb-knop blauw", "Toon oudere berichten"); meer.href = "#";
+        meer.onclick = function (e) {
+          e.preventDefault();
+          Array.prototype.forEach.call(body.querySelectorAll(".rb-item"), function (x) { x.style.display = ""; });
+          meer.style.display = "none";
+        };
+        body.appendChild(meer);
+      }
+      body.appendChild(el("p", "rb-stamp", "Deze lijst werkt zichzelf bij met berichten van lokale en regionale media."));
+      k.appendChild(body);
+      box.innerHTML = ""; box.appendChild(k);
+    }).catch(function () {});
+  }
+
   function start() {
+    mediaPagina();
     motiesPagina();
     vragenPagina();
     autoNieuws();
