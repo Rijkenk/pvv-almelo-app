@@ -633,6 +633,8 @@
       if (me) kaarten.push({ kop: "In de media", pad: PAD.media, dat: (me.bron || "") + " · " + dat(me.datum), titel: me.titel, meta: "", meer: "Alle berichten" });
       if (pers && pers.titel) kaarten.push({ kop: "Persberichten", pad: PAD.pers, dat: dat(pers.datum), titel: pers.titel, meta: "", meer: "Alle persberichten" });
       if (!kaarten.length) { box.style.display = "none"; return; }
+      var VOLGORDE = ["In de media", "Persberichten", "Moties en amendementen", "Schriftelijke vragen"]; // wens Kenneth 20-12-2026
+      kaarten.sort(function (a, b) { return VOLGORDE.indexOf(a.kop) - VOLGORDE.indexOf(b.kop); });
       if (!document.getElementById("pvv-hk-css")) {
         var s = document.createElement("style"); s.id = "pvv-hk-css"; s.textContent = HK_CSS; document.head.appendChild(s);
       }
