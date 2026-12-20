@@ -681,7 +681,69 @@
     }).catch(function () { box.style.display = "none"; });
   }
 
+  // ---------- Pagina Persberichten: kaarten uit de eigen Joomla-feed van die categorie ----------
+  var PB_CSS =
+    ".pvv-pb{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin:0 0 26px;font-family:inherit}" +
+    ".pvv-pb *{box-sizing:border-box}" +
+    ".pvv-pb a.pb{display:flex;flex-direction:column;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 22px rgba(16,37,84,.10);border-bottom:4px solid #e30613;color:#102554!important;text-decoration:none!important;transition:transform .15s,box-shadow .15s}" +
+    ".pvv-pb a.pb:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(16,37,84,.16)}" +
+    ".pvv-pb a.pb.eerste{grid-column:1/-1}" +
+    ".pvv-pb img.pb-img{display:block;width:100%;height:auto;margin:0;border-radius:0}" +
+    ".pvv-pb .pb-geen{height:8px;background:#102554;border-bottom:3px solid #ffcc00}" +
+    ".pvv-pb .pb-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}" +
+    ".pvv-pb .pb-dat{color:#e30613;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}" +
+    ".pvv-pb .pb-t{font-weight:800;font-size:18px;line-height:1.3;color:#102554}" +
+    ".pvv-pb .eerste .pb-t{font-size:23px}" +
+    ".pvv-pb .pb-i{font-size:14px;color:#43506b;margin-top:8px;line-height:1.5}" +
+    ".pvv-pb .pb-meer{margin-top:auto;padding-top:14px;font-weight:800;font-size:13px;color:#e30613;text-transform:uppercase;letter-spacing:.05em}" +
+    "@media (max-width:700px){.pvv-pb{grid-template-columns:1fr}}";
+  function persPagina() {
+    if (!/\/nieuws\/persberichten\/?$/.test(location.pathname) || !window.fetch || !window.DOMParser) return;
+    if (document.querySelector(".pvv-pb")) return;
+    fetch(PAD.pers + "?format=feed&type=rss", { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) {
+      var items = Array.prototype.map.call(new DOMParser().parseFromString(t, "text/xml").querySelectorAll("item"), function (it) {
+        var g = function (n) { var e = it.querySelector(n); return e ? e.textContent.trim() : ""; };
+        var html = g("description"), img = /<img[^>]+src="([^"]+)"/i.exec(html), src = img ? img[1] : "";
+        if (src && !/^(https?:)?\//.test(src)) src = "/almelo/" + src;
+        var d = document.createElement("div"); d.innerHTML = html.replace(/<img[^>]*>/gi, "");
+        var tekst = (d.textContent || "").replace(/\{[^}]*\}/g, "").replace(/\s+/g, " ").trim();
+        if (tekst.length > 230) tekst = tekst.slice(0, 225).replace(/\s+\S*$/, "") + "…";
+        return { titel: g("title"), link: g("link"), datum: g("pubDate"), img: src, tekst: tekst };
+      }).filter(function (x) { return x.titel && /^https:\/\/pvvoverijssel\.nl\/almelo\//.test(x.link); });
+      if (!items.length) return;
+      if (!document.getElementById("pvv-pb-css")) {
+        var s = document.createElement("style"); s.id = "pvv-pb-css"; s.textContent = PB_CSS; document.head.appendChild(s);
+      }
+      // Kale Joomla-lijst verbergen
+      Array.prototype.forEach.call(document.querySelectorAll("#tm-main a[href*='/persberichten/'], main a[href*='/persberichten/']"), function (a) {
+        var lijst = a.closest("table, ul, ol, form, .uk-list, .category-list, .uk-panel, .uk-card") || a.parentElement;
+        if (lijst && !lijst.closest(".pvv-pb")) lijst.style.display = "none";
+      });
+      Array.prototype.forEach.call(document.querySelectorAll("#tm-main p, main p"), function (p) {
+        if (/bevat geen artikelen/i.test(p.textContent)) p.style.display = "none";
+      });
+      var box = el("div", "pvv-pb");
+      items.forEach(function (x, i) {
+        var a = el("a", "pb" + (i === 0 ? " eerste" : "")); a.href = x.link;
+        if (x.img) { var im = el("img", "pb-img"); im.src = x.img; im.alt = ""; im.loading = "lazy"; a.appendChild(im); }
+        else a.appendChild(el("div", "pb-geen"));
+        var b = el("div", "pb-body");
+        var d = new Date(x.datum);
+        if (!isNaN(d)) b.appendChild(el("div", "pb-dat", "Persbericht · " + kortDatum(d)));
+        b.appendChild(el("div", "pb-t", x.titel));
+        if (x.tekst) b.appendChild(el("div", "pb-i", x.tekst));
+        b.appendChild(el("div", "pb-meer", "Lees het persbericht ›"));
+        a.appendChild(b); box.appendChild(a);
+      });
+      var msg = document.getElementById("system-message-container");
+      var main = document.getElementById("tm-main") || document.querySelector("main");
+      if (msg && msg.parentNode) msg.parentNode.insertBefore(box, msg.nextSibling);
+      else if (main) main.insertBefore(box, main.firstChild);
+    }).catch(function () {});
+  }
+
   function start() {
+    persPagina();
     homeKaarten();
     mediaPagina();
     motiesPagina();
