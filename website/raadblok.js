@@ -568,7 +568,98 @@
     }).catch(function () {});
   }
 
+  // ---------- Homepage: per zelfbijwerkende pagina een kaart met het nieuwste item; klik = naar die pagina ----------
+  // Komt vanzelf bovenaan de homepage, of in <div class="pvv-home-kaarten"></div>.
+  var HK_CSS =
+    ".pvv-hk{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:0 0 26px;font-family:inherit}" +
+    ".pvv-hk *{box-sizing:border-box}" +
+    ".pvv-hk a.hk{display:flex;flex-direction:column;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 22px rgba(16,37,84,.10);border-bottom:4px solid #e30613;color:#102554!important;text-decoration:none!important;transition:transform .15s,box-shadow .15s}" +
+    ".pvv-hk a.hk:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(16,37,84,.16)}" +
+    ".pvv-hk .hk-kop{background:#102554;border-bottom:3px solid #ffcc00;padding:12px 16px;color:#ffcc00;font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase}" +
+    ".pvv-hk .hk-body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}" +
+    ".pvv-hk .hk-dat{color:#e30613;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}" +
+    ".pvv-hk .hk-t{font-weight:800;font-size:16px;line-height:1.3;color:#102554;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}" +
+    ".pvv-hk .hk-m{font-size:13px;color:#5a6275;margin-top:8px}" +
+    ".pvv-hk .hk-lab{display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:20px;padding:2px 9px;margin-right:6px}" +
+    ".pvv-hk .hk-meer{margin-top:auto;padding-top:14px;font-weight:800;font-size:13px;color:#e30613;text-transform:uppercase;letter-spacing:.05em}" +
+    ".pvv-hk.n1{grid-template-columns:1fr}.pvv-hk.n3{grid-template-columns:repeat(3,1fr)}" +
+    "@media (max-width:900px){.pvv-hk.n3{grid-template-columns:1fr}}" +
+    "@media (max-width:600px){.pvv-hk{grid-template-columns:1fr}}";
+  var PAD = {
+    moties: MOTIES, vragen: "/almelo/index.php/nieuws/schriftelijke-vragen",
+    media: "/almelo/index.php/nieuws/in-de-media-1", pers: "/almelo/index.php/nieuws/persberichten"
+  };
+  function isHome() { return /^\/almelo\/?(index\.php\/?(home\/?)?)?$/.test(location.pathname) && !/[?&](limitstart|start)=[1-9]/.test(location.search); }
+  function persFeed() { // eigen Joomla-categorie, zelfde domein: geen CORS nodig
+    return fetch(PAD.pers + "?format=feed&type=rss", { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.text(); })
+      .then(function (t) {
+        var it = new DOMParser().parseFromString(t, "text/xml").querySelector("item");
+        if (!it) return null;
+        var g = function (n) { var e = it.querySelector(n); return e ? e.textContent.trim() : ""; };
+        return { titel: g("title"), datum: g("pubDate") };
+      });
+  }
+  function homeKaarten() {
+    var box = document.querySelector(".pvv-home-kaarten");
+    if (!box) {
+      if (!isHome()) return;
+      box = el("div", "pvv-home-kaarten");
+      var msg = document.getElementById("system-message-container");
+      var main = document.getElementById("tm-main") || document.querySelector("main");
+      if (msg && msg.parentNode) msg.parentNode.insertBefore(box, msg.nextSibling);
+      else if (main) main.insertBefore(box, main.firstChild);
+      else return;
+    }
+    if (box.getAttribute("data-auto") || !window.fetch || !window.Promise) return;
+    box.setAttribute("data-auto", "1");
+    var nix = function () { return null; };
+    Promise.all([haal(PVVDATA).catch(nix), haal(MEDIA).catch(nix), persFeed().catch(nix)]).then(function (r) {
+      var pvv = r[0] || {}, media = r[1] || {}, pers = r[2], kaarten = [];
+      function nieuwste(l) { return (l || []).filter(function (x) { return x && x.datum && x.titel; }).sort(function (a, b) { return a.datum < b.datum ? 1 : a.datum > b.datum ? -1 : 0; })[0]; }
+      function dat(s) { var d = /^\d{4}-\d\d-\d\d/.test(s || "") ? isoDatum(s) : new Date(s); return d && !isNaN(d) ? kortDatum(d) : ""; }
+      var mo = nieuwste((pvv.moties || []).map(function (x) { x._s = "Motie"; return x; }).concat((pvv.amendementen || []).map(function (x) { x._s = "Amendement"; return x; })));
+      if (mo) {
+        var st = statusVan(mo.status);
+        kaarten.push({ kop: "Moties en amendementen", pad: PAD.moties, dat: mo._s + " · " + dat(mo.datum), titel: schoneTitel(mo.titel),
+          lab: st === "overig" ? "" : st.charAt(0).toUpperCase() + st.slice(1), kleur: KLEUR[st], meta: wie(mo).tekst, meer: "Alle moties" });
+      }
+      var vr = nieuwste(pvv.vragen);
+      if (vr) {
+        var klaar = !!(vr.beantwoord || vr.antwoord_pdf);
+        kaarten.push({ kop: "Schriftelijke vragen", pad: PAD.vragen, dat: "Vragen · " + dat(vr.datum), titel: vr.kop || vr.titel,
+          lab: klaar ? "Beantwoord" : "Wacht op antwoord", kleur: klaar ? "#1f8a4c" : "#c99a00", meta: "", meer: "Alle vragen" });
+      }
+      var me = nieuwste(media.items);
+      if (me) kaarten.push({ kop: "In de media", pad: PAD.media, dat: (me.bron || "") + " · " + dat(me.datum), titel: me.titel, meta: "", meer: "Alle berichten" });
+      if (pers && pers.titel) kaarten.push({ kop: "Persberichten", pad: PAD.pers, dat: dat(pers.datum), titel: pers.titel, meta: "", meer: "Alle persberichten" });
+      if (!kaarten.length) { box.style.display = "none"; return; }
+      var VOLGORDE = ["In de media", "Persberichten", "Moties en amendementen", "Schriftelijke vragen"]; // wens Kenneth 20-12-2026
+      kaarten.sort(function (a, b) { return VOLGORDE.indexOf(a.kop) - VOLGORDE.indexOf(b.kop); });
+      if (!document.getElementById("pvv-hk-css")) {
+        var s = document.createElement("style"); s.id = "pvv-hk-css"; s.textContent = HK_CSS; document.head.appendChild(s);
+      }
+      box.className = "pvv-home-kaarten pvv-hk n" + kaarten.length;
+      box.innerHTML = "";
+      kaarten.forEach(function (k) {
+        var a = el("a", "hk"); a.href = k.pad;
+        a.appendChild(el("div", "hk-kop", k.kop));
+        var b = el("div", "hk-body");
+        if (k.dat) b.appendChild(el("div", "hk-dat", k.dat));
+        b.appendChild(el("div", "hk-t", k.titel));
+        if (k.lab || k.meta) {
+          var m = el("div", "hk-m");
+          if (k.lab) { var l = el("span", "hk-lab", k.lab); l.style.background = k.kleur || "#102554"; m.appendChild(l); }
+          if (k.meta) m.appendChild(document.createTextNode(k.meta));
+          b.appendChild(m);
+        }
+        b.appendChild(el("div", "hk-meer", k.meer + " ›"));
+        a.appendChild(b); box.appendChild(a);
+      });
+    }).catch(function () { box.style.display = "none"; });
+  }
+
   function start() {
+    homeKaarten();
     mediaPagina();
     motiesPagina();
     vragenPagina();

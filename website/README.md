@@ -11,3 +11,7 @@ In Joomla: zie website-automatisch/PLAKBLOKKEN-KLAAR.txt in de projectmap. Homep
 - `scripts/media.py` zoekt elk uur in de feeds van 1Twente, Almelo1 en Oost naar berichten over de PVV-fractie Almelo (fractienamen, "PVV-fractie", "fractie van de PVV" e.d. in combinatie met Almelo) en schrijft `media.json` op branch `nieuws-data`. Alleen kop, datum, bron en link.
 - `raadblok.js` toont de lijst vanzelf bovenaan `/almelo/index.php/nieuws/in-de-media` (ook `in-de-media-1`) (of in `<div class="pvv-media"></div>`).
 - Onterechte treffer verbergen: zet de link in `website.json` onder `media_verbergen`.
+
+## Homepage-kaarten (automatisch)
+- `homeKaarten()` in `raadblok.js` zet bovenaan de homepage (`/almelo/`, `/almelo/index.php`) per zelfbijwerkende pagina een kaart met het nieuwste item, in deze volgorde: In de media (`media.json`), Persberichten (eigen Joomla-RSS van die categorie), moties en amendementen en schriftelijke vragen (beide `pvv.json`). Klik op een kaart gaat naar die pagina. Een kaart zonder inhoud verschijnt niet.
+- Staat het blok op de verkeerde plek, plaats dan `<div class="pvv-home-kaarten"></div>` in een module of Builder-element; dan komt het daar.
