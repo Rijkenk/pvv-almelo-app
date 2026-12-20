@@ -588,7 +588,16 @@
     ".pvv-hk .groot .hk-t{font-size:22px;-webkit-line-clamp:3}" +
     ".pvv-hk.n1{grid-template-columns:1fr}.pvv-hk.n3{grid-template-columns:repeat(3,1fr)}" +
     "@media (max-width:900px){.pvv-hk.n3{grid-template-columns:1fr}}" +
-    "@media (max-width:600px){.pvv-hk{grid-template-columns:1fr}}";
+    "@media (max-width:600px){.pvv-hk{grid-template-columns:1fr}}" +
+    // Homepage op volle breedte: zijkolom-modules onder de kaarten, in rijen van drie (wens Kenneth 20-12-2026)
+    ".pvv-home-breed>*{width:100%!important;flex:0 0 100%!important;max-width:100%!important}" +
+    ".pvv-home-breed>#tm-sidebar{margin-top:10px!important}.pvv-home-breed>#tm-sidebar::before{display:none!important}" +
+    ".pvv-home-breed>#tm-sidebar>.uk-grid{display:grid!important;grid-template-columns:repeat(3,1fr);gap:24px;margin-left:0!important;align-items:start}" +
+    ".pvv-home-breed>#tm-sidebar>.uk-grid>*{padding-left:0!important;margin-top:0!important;width:auto!important}" +
+    ".pvv-home-breed .pvv-hk{grid-template-columns:repeat(4,1fr)}.pvv-home-breed .pvv-hk.n3{grid-template-columns:repeat(3,1fr)}" +
+    ".pvv-home-breed .pvv-hk img.hk-img{max-height:380px;object-fit:contain;background:#102554}" +
+    "@media (max-width:1100px){.pvv-home-breed>#tm-sidebar>.uk-grid{grid-template-columns:repeat(2,1fr)}.pvv-home-breed .pvv-hk{grid-template-columns:repeat(2,1fr)}}" +
+    "@media (max-width:640px){.pvv-home-breed>#tm-sidebar>.uk-grid,.pvv-home-breed .pvv-hk,.pvv-home-breed .pvv-hk.n3{grid-template-columns:1fr}}";
   var PAD = {
     moties: MOTIES, vragen: "/almelo/index.php/nieuws/schriftelijke-vragen",
     media: "/almelo/index.php/nieuws/in-de-media-1", pers: "/almelo/index.php/nieuws/persberichten",
@@ -656,6 +665,8 @@
       if (!document.getElementById("pvv-hk-css")) {
         var s = document.createElement("style"); s.id = "pvv-hk-css"; s.textContent = HK_CSS; document.head.appendChild(s);
       }
+      var zk = document.getElementById("tm-sidebar");
+      if (zk && zk.parentElement && isHome()) zk.parentElement.classList.add("pvv-home-breed");
       box.className = "pvv-home-kaarten pvv-hk n" + kaarten.filter(function (k) { return !k.groot; }).length;
       box.innerHTML = "";
       kaarten.forEach(function (k) {
