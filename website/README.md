@@ -13,5 +13,5 @@ In Joomla: zie website-automatisch/PLAKBLOKKEN-KLAAR.txt in de projectmap. Homep
 - Onterechte treffer verbergen: zet de link in `website.json` onder `media_verbergen`.
 
 ## Homepage-kaarten (automatisch)
-- `homeKaarten()` in `raadblok.js` zet bovenaan de homepage (`/almelo/`, `/almelo/index.php`) per zelfbijwerkende pagina een kaart met het nieuwste item, in deze volgorde: In de media (`media.json`), Persberichten (eigen Joomla-RSS van die categorie), moties en amendementen en schriftelijke vragen (beide `pvv.json`). Klik op een kaart gaat naar die pagina. Een kaart zonder inhoud verschijnt niet.
+- `homeKaarten()` in `raadblok.js` zet bovenaan de homepage (`/almelo/`, `/almelo/index.php`) per zelfbijwerkende pagina een kaart met het nieuwste item, in deze volgorde: Laatste nieuws (breed, met foto; eigen Joomla-RSS van Nieuws, zonder persberichten en andere subpagina's), In de media (`media.json`), Persberichten (eigen Joomla-RSS van die categorie), moties en amendementen en schriftelijke vragen (beide `pvv.json`). Klik op een kaart gaat naar die pagina. Een kaart zonder inhoud verschijnt niet.
 - Staat het blok op de verkeerde plek, plaats dan `<div class="pvv-home-kaarten"></div>` in een module of Builder-element; dan komt het daar.

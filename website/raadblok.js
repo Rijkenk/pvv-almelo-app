@@ -582,21 +582,35 @@
     ".pvv-hk .hk-m{font-size:13px;color:#5a6275;margin-top:8px}" +
     ".pvv-hk .hk-lab{display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:20px;padding:2px 9px;margin-right:6px}" +
     ".pvv-hk .hk-meer{margin-top:auto;padding-top:14px;font-weight:800;font-size:13px;color:#e30613;text-transform:uppercase;letter-spacing:.05em}" +
+    ".pvv-hk a.hk.groot{grid-column:1/-1;flex-direction:row}" +
+    ".pvv-hk .hk-img{flex:0 0 44%;min-height:220px;background:#102554 center/cover no-repeat}" +
+    ".pvv-hk .hk-kol{display:flex;flex-direction:column;flex:1}" +
+    ".pvv-hk .groot .hk-t{font-size:22px;-webkit-line-clamp:3}" +
+    "@media (max-width:600px){.pvv-hk a.hk.groot{flex-direction:column}.pvv-hk .hk-img{flex-basis:auto;min-height:180px}}" +
     ".pvv-hk.n1{grid-template-columns:1fr}.pvv-hk.n3{grid-template-columns:repeat(3,1fr)}" +
     "@media (max-width:900px){.pvv-hk.n3{grid-template-columns:1fr}}" +
     "@media (max-width:600px){.pvv-hk{grid-template-columns:1fr}}";
   var PAD = {
     moties: MOTIES, vragen: "/almelo/index.php/nieuws/schriftelijke-vragen",
-    media: "/almelo/index.php/nieuws/in-de-media-1", pers: "/almelo/index.php/nieuws/persberichten"
+    media: "/almelo/index.php/nieuws/in-de-media-1", pers: "/almelo/index.php/nieuws/persberichten",
+    nieuws: "/almelo/index.php/nieuws"
   };
   function isHome() { return /^\/almelo\/?(index\.php\/?(home\/?)?)?$/.test(location.pathname) && !/[?&](limitstart|start)=[1-9]/.test(location.search); }
-  function persFeed() { // eigen Joomla-categorie, zelfde domein: geen CORS nodig
-    return fetch(PAD.pers + "?format=feed&type=rss", { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.text(); })
+  function joomlaFeed(pad, weg) { // eigen Joomla-categorie, zelfde domein: geen CORS nodig
+    return fetch(pad + "?format=feed&type=rss", { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.text(); })
       .then(function (t) {
-        var it = new DOMParser().parseFromString(t, "text/xml").querySelector("item");
-        if (!it) return null;
-        var g = function (n) { var e = it.querySelector(n); return e ? e.textContent.trim() : ""; };
-        return { titel: g("title"), datum: g("pubDate") };
+        var items = new DOMParser().parseFromString(t, "text/xml").querySelectorAll("item");
+        for (var i = 0; i < items.length; i++) {
+          var it = items[i];
+          var g = function (n) { var e = it.querySelector(n); return e ? e.textContent.trim() : ""; };
+          var link = g("link");
+          if (weg && weg.test(link)) continue; // bijv. persberichten niet nog eens als nieuws
+          var img = /<img[^>]+src="([^"]+)"/i.exec(g("description"));
+          var src = img ? img[1] : "";
+          if (src && !/^(https?:)?\//.test(src)) src = "/almelo/" + src;
+          return { titel: g("title"), datum: g("pubDate"), link: link, img: src };
+        }
+        return null;
       });
   }
   function homeKaarten() {
@@ -613,8 +627,9 @@
     if (box.getAttribute("data-auto") || !window.fetch || !window.Promise) return;
     box.setAttribute("data-auto", "1");
     var nix = function () { return null; };
-    Promise.all([haal(PVVDATA).catch(nix), haal(MEDIA).catch(nix), persFeed().catch(nix)]).then(function (r) {
-      var pvv = r[0] || {}, media = r[1] || {}, pers = r[2], kaarten = [];
+    Promise.all([haal(PVVDATA).catch(nix), haal(MEDIA).catch(nix), joomlaFeed(PAD.pers).catch(nix),
+      joomlaFeed(PAD.nieuws, /\/(persberichten|in-de-media[^/]*|moties-en-amendementen|schriftelijke-vragen)\//).catch(nix)]).then(function (r) {
+      var pvv = r[0] || {}, media = r[1] || {}, pers = r[2], nws = r[3], kaarten = [];
       function nieuwste(l) { return (l || []).filter(function (x) { return x && x.datum && x.titel; }).sort(function (a, b) { return a.datum < b.datum ? 1 : a.datum > b.datum ? -1 : 0; })[0]; }
       function dat(s) { var d = /^\d{4}-\d\d-\d\d/.test(s || "") ? isoDatum(s) : new Date(s); return d && !isNaN(d) ? kortDatum(d) : ""; }
       var mo = nieuwste((pvv.moties || []).map(function (x) { x._s = "Motie"; return x; }).concat((pvv.amendementen || []).map(function (x) { x._s = "Amendement"; return x; })));
@@ -631,18 +646,27 @@
       }
       var me = nieuwste(media.items);
       if (me) kaarten.push({ kop: "In de media", pad: PAD.media, dat: (me.bron || "") + " · " + dat(me.datum), titel: me.titel, meta: "", meer: "Alle berichten" });
+      if (nws && nws.titel) {
+        var eigen = veiligeLink(nws.link) || (/^https:\/\/pvvoverijssel\.nl\/almelo\//.test(nws.link) ? nws.link : null);
+        kaarten.push({ kop: "Laatste nieuws", pad: eigen || PAD.nieuws, dat: dat(nws.datum), titel: nws.titel, img: nws.img, groot: true, meta: "", meer: "Lees het bericht" });
+      }
       if (pers && pers.titel) kaarten.push({ kop: "Persberichten", pad: PAD.pers, dat: dat(pers.datum), titel: pers.titel, meta: "", meer: "Alle persberichten" });
       if (!kaarten.length) { box.style.display = "none"; return; }
-      var VOLGORDE = ["In de media", "Persberichten", "Moties en amendementen", "Schriftelijke vragen"]; // wens Kenneth 20-12-2026
+      var VOLGORDE = ["Laatste nieuws", "In de media", "Persberichten", "Moties en amendementen", "Schriftelijke vragen"]; // wens Kenneth 20-12-2026
       kaarten.sort(function (a, b) { return VOLGORDE.indexOf(a.kop) - VOLGORDE.indexOf(b.kop); });
       if (!document.getElementById("pvv-hk-css")) {
         var s = document.createElement("style"); s.id = "pvv-hk-css"; s.textContent = HK_CSS; document.head.appendChild(s);
       }
-      box.className = "pvv-home-kaarten pvv-hk n" + kaarten.length;
+      box.className = "pvv-home-kaarten pvv-hk n" + kaarten.filter(function (k) { return !k.groot; }).length;
       box.innerHTML = "";
       kaarten.forEach(function (k) {
-        var a = el("a", "hk"); a.href = k.pad;
-        a.appendChild(el("div", "hk-kop", k.kop));
+        var a = el("a", "hk" + (k.groot ? " groot" : "")); a.href = k.pad;
+        if (k.groot && k.img) {
+          var fig = el("div", "hk-img"); fig.style.backgroundImage = "url(\"" + k.img.replace(/["\\]/g, "") + "\")"; a.appendChild(fig);
+        }
+        var kol = k.groot ? el("div", "hk-kol") : a;
+        if (k.groot) a.appendChild(kol);
+        kol.appendChild(el("div", "hk-kop", k.kop));
         var b = el("div", "hk-body");
         if (k.dat) b.appendChild(el("div", "hk-dat", k.dat));
         b.appendChild(el("div", "hk-t", k.titel));
@@ -653,7 +677,7 @@
           b.appendChild(m);
         }
         b.appendChild(el("div", "hk-meer", k.meer + " ›"));
-        a.appendChild(b); box.appendChild(a);
+        kol.appendChild(b); box.appendChild(a);
       });
     }).catch(function () { box.style.display = "none"; });
   }
