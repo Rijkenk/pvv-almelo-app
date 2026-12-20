@@ -582,11 +582,10 @@
     ".pvv-hk .hk-m{font-size:13px;color:#5a6275;margin-top:8px}" +
     ".pvv-hk .hk-lab{display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:20px;padding:2px 9px;margin-right:6px}" +
     ".pvv-hk .hk-meer{margin-top:auto;padding-top:14px;font-weight:800;font-size:13px;color:#e30613;text-transform:uppercase;letter-spacing:.05em}" +
-    ".pvv-hk a.hk.groot{grid-column:1/-1;flex-direction:row}" +
-    ".pvv-hk .hk-img{flex:0 0 44%;min-height:220px;background:#102554 center/cover no-repeat}" +
+    ".pvv-hk a.hk.groot{grid-column:1/-1;flex-direction:column}" +
+    ".pvv-hk img.hk-img{display:block;width:100%;height:auto;max-height:none;margin:0;border-radius:0}" +
     ".pvv-hk .hk-kol{display:flex;flex-direction:column;flex:1}" +
     ".pvv-hk .groot .hk-t{font-size:22px;-webkit-line-clamp:3}" +
-    "@media (max-width:600px){.pvv-hk a.hk.groot{flex-direction:column}.pvv-hk .hk-img{flex-basis:auto;min-height:180px}}" +
     ".pvv-hk.n1{grid-template-columns:1fr}.pvv-hk.n3{grid-template-columns:repeat(3,1fr)}" +
     "@media (max-width:900px){.pvv-hk.n3{grid-template-columns:1fr}}" +
     "@media (max-width:600px){.pvv-hk{grid-template-columns:1fr}}";
@@ -662,7 +661,7 @@
       kaarten.forEach(function (k) {
         var a = el("a", "hk" + (k.groot ? " groot" : "")); a.href = k.pad;
         if (k.groot && k.img) {
-          var fig = el("div", "hk-img"); fig.style.backgroundImage = "url(\"" + k.img.replace(/["\\]/g, "") + "\")"; a.appendChild(fig);
+          var fig = el("img", "hk-img"); fig.src = k.img; fig.alt = ""; fig.loading = "lazy"; a.appendChild(fig);
         }
         var kol = k.groot ? el("div", "hk-kol") : a;
         if (k.groot) a.appendChild(kol);
