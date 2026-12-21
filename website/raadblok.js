@@ -591,11 +591,27 @@
     "@media (max-width:600px){.pvv-hk{grid-template-columns:1fr}}" +
     // Homepage op volle breedte: zijkolom-modules onder de kaarten, in rijen van drie (wens Kenneth 20-12-2026)
     ".pvv-home-breed>*{width:100%!important;flex:0 0 100%!important;max-width:100%!important}" +
-    ".pvv-home-breed>#tm-sidebar{margin-top:10px!important}.pvv-home-breed>#tm-sidebar::before{display:none!important}" +
-    ".pvv-home-breed>#tm-sidebar>.uk-grid{display:grid!important;grid-template-columns:repeat(3,1fr);gap:24px;margin-left:0!important;align-items:start}" +
+    ".pvv-home-breed .pvv-hk{margin-bottom:0!important}.pvv-home-breed>#tm-sidebar{margin-top:-46px!important}.pvv-home-breed>#tm-sidebar::before{display:none!important}" +
+    ".pvv-home-breed>#tm-sidebar>.uk-grid{display:grid!important;grid-template-columns:repeat(3,1fr);gap:24px;margin-left:0!important;align-items:stretch!important}" +
     ".pvv-home-breed>#tm-sidebar>.uk-grid>*{padding-left:0!important;margin-top:0!important;width:auto!important}" +
     ".pvv-home-breed .pvv-hk{grid-template-columns:repeat(4,1fr)}.pvv-home-breed .pvv-hk.n3{grid-template-columns:repeat(3,1fr)}" +
     ".pvv-home-breed .pvv-hk img.hk-img{max-height:380px;object-fit:contain;background:#102554}" +
+    // zijkolomkaarten op home in dezelfde stijl als de homekaarten, even hoog per rij
+    ".pvv-home-breed>#tm-sidebar>.uk-grid>*{display:flex}.pvv-home-breed>#tm-sidebar>.uk-grid>*>*{flex:1 1 auto;width:100%}" +
+    ".pvv-home-breed #tm-sidebar .pvv-kaart{border-radius:12px!important;overflow:hidden;box-shadow:0 6px 22px rgba(16,37,84,.10)!important;border-bottom:4px solid #e30613!important;background:#fff!important}" +
+    ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom{padding:0 0 22px!important}" +
+    ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom>*{margin-left:0!important;margin-right:0!important;padding-left:22px!important;padding-right:22px!important}" +
+    ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom>:first-child{border-radius:0!important;margin-top:0!important;margin-bottom:18px!important;padding-top:20px!important;padding-bottom:18px!important}" +
+    ".pvv-home-breed #tm-sidebar .pvv-rb .rb-kaart{border-radius:12px;border-bottom-width:4px;box-shadow:0 6px 22px rgba(16,37,84,.10)}" +
+    ".pvv-home-breed #tm-sidebar .pvv-kaart>h3{background:#102554;color:#fff!important;margin:0!important;padding:18px 22px!important;border-bottom:4px solid #ffcc00;font-size:20px;text-transform:uppercase}" +
+    ".pvv-home-breed #tm-sidebar .pvv-kaart:has(>.custom>p:first-child img){display:flex;flex-direction:column}" +
+    ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom:has(>p:first-child img){padding:0!important;flex:1;display:flex;align-items:center;background:#102554}" +
+    ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom>p:first-child:has(img){padding:0!important;margin:0!important;flex:1;display:flex}" +
+    ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom>p:first-child:has(img) a{display:flex;flex:1;align-items:center;justify-content:center}" +
+    ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom>p:first-child img{display:block;height:auto;width:auto;max-width:100%;max-height:320px;object-fit:contain}" +
+    ".pvv-home-breed #tm-sidebar #module-117>.custom>p:first-child{background:#102554;color:#ffcc00!important;margin:0!important;padding-bottom:4px!important}" +
+    ".pvv-home-breed #tm-sidebar #module-117>.custom>p:nth-child(2){background:#102554;color:#fff!important;margin:0 0 18px!important;padding-bottom:18px!important;border-bottom:4px solid #ffcc00}" +
+    ".pvv-home-breed #tm-sidebar #module-117>.custom>p:nth-child(3){display:none}" +
     "@media (max-width:1100px){.pvv-home-breed>#tm-sidebar>.uk-grid{grid-template-columns:repeat(2,1fr)}.pvv-home-breed .pvv-hk{grid-template-columns:repeat(2,1fr)}}" +
     "@media (max-width:640px){.pvv-home-breed>#tm-sidebar>.uk-grid,.pvv-home-breed .pvv-hk,.pvv-home-breed .pvv-hk.n3{grid-template-columns:1fr}}";
   var PAD = {
