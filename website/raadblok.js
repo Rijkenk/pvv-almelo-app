@@ -605,6 +605,7 @@
     ".pvv-home-breed #tm-sidebar .pvv-rb .rb-kaart{border-radius:12px;border-bottom-width:4px;box-shadow:0 6px 22px rgba(16,37,84,.10)}" +
     ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom>div:first-child{border-bottom:4px solid #ffcc00!important}" + // Steun-module miste de gele streep
     ".pvv-home-breed #tm-sidebar .pvv-kaart>h3{background:#102554;color:#fff!important;margin:0!important;padding:18px 22px!important;border-bottom:4px solid #ffcc00;font-size:20px;text-transform:uppercase}" +
+    ".pvv-home-breed #tm-sidebar .pvv-kaart>h3::after{display:none!important}" + // geen klein geel streepje onder Ons programma
     ".pvv-home-breed #tm-sidebar .pvv-kaart:has(>.custom>p:first-child img){display:flex;flex-direction:column}" +
     ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom:has(>p:first-child img){padding:0!important;flex:1;display:flex;align-items:center;background:#102554}" +
     ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom>p:first-child:has(img){padding:0!important;margin:0!important;flex:1;display:flex}" +
