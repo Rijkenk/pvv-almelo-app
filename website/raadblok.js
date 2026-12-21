@@ -603,7 +603,9 @@
     ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom>*{margin-left:0!important;margin-right:0!important;padding-left:22px!important;padding-right:22px!important}" +
     ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom>:first-child{border-radius:0!important;margin-top:0!important;margin-bottom:18px!important;padding-top:20px!important;padding-bottom:18px!important}" +
     ".pvv-home-breed #tm-sidebar .pvv-rb .rb-kaart{border-radius:12px;border-bottom-width:4px;box-shadow:0 6px 22px rgba(16,37,84,.10)}" +
+    ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom>div:first-child{border-bottom:4px solid #ffcc00!important}" + // Steun-module miste de gele streep
     ".pvv-home-breed #tm-sidebar .pvv-kaart>h3{background:#102554;color:#fff!important;margin:0!important;padding:18px 22px!important;border-bottom:4px solid #ffcc00;font-size:20px;text-transform:uppercase}" +
+    ".pvv-home-breed #tm-sidebar .pvv-kaart>h3::after{display:none!important}" + // geen klein geel streepje onder Ons programma
     ".pvv-home-breed #tm-sidebar .pvv-kaart:has(>.custom>p:first-child img){display:flex;flex-direction:column}" +
     ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom:has(>p:first-child img){padding:0!important;flex:1;display:flex;align-items:center;background:#102554}" +
     ".pvv-home-breed #tm-sidebar .pvv-kaart>.custom>p:first-child:has(img){padding:0!important;margin:0!important;flex:1;display:flex}" +
@@ -683,12 +685,23 @@
       }
       var zk = document.getElementById("tm-sidebar");
       if (zk && zk.parentElement && isHome()) zk.parentElement.classList.add("pvv-home-breed");
+      // vaste ruimte (24px) tussen homekaarten en zijkolomkaarten, op elk scherm (mobiel had 0)
+      function sluitGat() {
+        if (!zk || !zk.parentElement || !zk.parentElement.classList.contains("pvv-home-breed") || !box.offsetHeight) return;
+        var eerste = Array.prototype.filter.call(zk.querySelectorAll(".uk-grid > *"), function (c) { return c.offsetHeight > 0; })[0];
+        if (!eerste) return;
+        var gat = eerste.getBoundingClientRect().top - box.getBoundingClientRect().bottom;
+        var nu = parseFloat(getComputedStyle(zk).marginTop) || 0;
+        if (Math.abs(gat - 24) > 1) zk.style.setProperty("margin-top", Math.round(nu + 24 - gat) + "px", "important");
+      }
+      var gatT; window.addEventListener("resize", function () { clearTimeout(gatT); gatT = setTimeout(sluitGat, 150); });
+      window.addEventListener("load", sluitGat); setTimeout(sluitGat, 400); setTimeout(sluitGat, 1500);
       box.className = "pvv-home-kaarten pvv-hk n" + kaarten.filter(function (k) { return !k.groot; }).length;
       box.innerHTML = "";
       kaarten.forEach(function (k) {
         var a = el("a", "hk" + (k.groot ? " groot" : "")); a.href = k.pad;
         if (k.groot && k.img) {
-          var fig = el("img", "hk-img"); fig.src = k.img; fig.alt = ""; fig.loading = "lazy"; a.appendChild(fig);
+          var fig = el("img", "hk-img"); fig.src = k.img; fig.alt = ""; fig.loading = "lazy"; fig.addEventListener("load", sluitGat); a.appendChild(fig);
         }
         var kol = k.groot ? el("div", "hk-kol") : a;
         if (k.groot) a.appendChild(kol);
